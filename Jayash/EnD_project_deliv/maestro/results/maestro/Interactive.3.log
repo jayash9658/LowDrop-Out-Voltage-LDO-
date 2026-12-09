@@ -1,0 +1,581 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Dec  4 13:15:32 2026 
+Best design point: 1
+Design specs: 
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_0 - 
+	D01_UGB_Hz		4.043M
+	D01_PhaseMargin_deg		135
+	D01_GainMargin_dB		88.51
+	D01_DC_LoopGain_dB		80.42
+	D10_PSRR_DC_dB		70.19
+	D10_PSRR_min_dB		2.936
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_1 - 
+	D01_UGB_Hz		9.526M
+	D01_PhaseMargin_deg		99.1
+	D01_GainMargin_dB		87.12
+	D01_DC_LoopGain_dB		76.78
+	D10_PSRR_DC_dB		68.9
+	D10_PSRR_min_dB		4.121
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_2 - 
+	D01_UGB_Hz		10.88M
+	D01_PhaseMargin_deg		87.23
+	D01_GainMargin_dB		30.02
+	D01_DC_LoopGain_dB		71.28
+	D10_PSRR_DC_dB		65.38
+	D10_PSRR_min_dB		5.58
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_3 - 
+	D01_UGB_Hz		4.915M
+	D01_PhaseMargin_deg		131.9
+	D01_GainMargin_dB		88.67
+	D01_DC_LoopGain_dB		84.56
+	D10_PSRR_DC_dB		86.73
+	D10_PSRR_min_dB		2.895
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_4 - 
+	D01_UGB_Hz		9.929M
+	D01_PhaseMargin_deg		97.07
+	D01_GainMargin_dB		87.21
+	D01_DC_LoopGain_dB		81.58
+	D10_PSRR_DC_dB		86.33
+	D10_PSRR_min_dB		4.093
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_5 - 
+	D01_UGB_Hz		11.41M
+	D01_PhaseMargin_deg		84.66
+	D01_GainMargin_dB		29.59
+	D01_DC_LoopGain_dB		77.73
+	D10_PSRR_DC_dB		79.77
+	D10_PSRR_min_dB		5.578
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_6 - 
+	D01_UGB_Hz		5.272M
+	D01_PhaseMargin_deg		130.4
+	D01_GainMargin_dB		89.12
+	D01_DC_LoopGain_dB		85.95
+	D10_PSRR_DC_dB		65.53
+	D10_PSRR_min_dB		2.878
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_7 - 
+	D01_UGB_Hz		10.13M
+	D01_PhaseMargin_deg		96.43
+	D01_GainMargin_dB		87.64
+	D01_DC_LoopGain_dB		83.28
+	D10_PSRR_DC_dB		64.28
+	D10_PSRR_min_dB		4.092
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_8 - 
+	D01_UGB_Hz		11.63M
+	D01_PhaseMargin_deg		84.1
+	D01_GainMargin_dB		30.23
+	D01_DC_LoopGain_dB		79.73
+	D10_PSRR_DC_dB		63.43
+	D10_PSRR_min_dB		5.591
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_9 - 
+	D01_UGB_Hz		8.118M
+	D01_PhaseMargin_deg		116.2
+	D01_GainMargin_dB		86.99
+	D01_DC_LoopGain_dB		80.52
+	D10_PSRR_DC_dB		71.48
+	D10_PSRR_min_dB		2.637
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_10 - 
+	D01_UGB_Hz		11.76M
+	D01_PhaseMargin_deg		89.56
+	D01_GainMargin_dB		85.03
+	D01_DC_LoopGain_dB		77.05
+	D10_PSRR_DC_dB		70.29
+	D10_PSRR_min_dB		3.799
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_11 - 
+	D01_UGB_Hz		13.01M
+	D01_PhaseMargin_deg		79.23
+	D01_GainMargin_dB		27.78
+	D01_DC_LoopGain_dB		72.26
+	D10_PSRR_DC_dB		67.64
+	D10_PSRR_min_dB		5.278
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_12 - 
+	D01_UGB_Hz		8.565M
+	D01_PhaseMargin_deg		114
+	D01_GainMargin_dB		87.14
+	D01_DC_LoopGain_dB		84.11
+	D10_PSRR_DC_dB		85.37
+	D10_PSRR_min_dB		2.586
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_13 - 
+	D01_UGB_Hz		12.17M
+	D01_PhaseMargin_deg		87.89
+	D01_GainMargin_dB		85.07
+	D01_DC_LoopGain_dB		81.17
+	D10_PSRR_DC_dB		85.01
+	D10_PSRR_min_dB		3.762
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_14 - 
+	D01_UGB_Hz		13.51M
+	D01_PhaseMargin_deg		77.31
+	D01_GainMargin_dB		27.49
+	D01_DC_LoopGain_dB		77.3
+	D10_PSRR_DC_dB		80.53
+	D10_PSRR_min_dB		5.26
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_15 - 
+	D01_UGB_Hz		8.86M
+	D01_PhaseMargin_deg		113
+	D01_GainMargin_dB		87.86
+	D01_DC_LoopGain_dB		85.02
+	D10_PSRR_DC_dB		68.4
+	D10_PSRR_min_dB		2.564
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_16 - 
+	D01_UGB_Hz		12.45M
+	D01_PhaseMargin_deg		87.29
+	D01_GainMargin_dB		85.68
+	D01_DC_LoopGain_dB		82.39
+	D10_PSRR_DC_dB		67.22
+	D10_PSRR_min_dB		3.765
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_17 - 
+	D01_UGB_Hz		13.81M
+	D01_PhaseMargin_deg		76.79
+	D01_GainMargin_dB		27.42
+	D01_DC_LoopGain_dB		78.81
+	D10_PSRR_DC_dB		66.64
+	D10_PSRR_min_dB		5.282
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_18 - 
+	D01_UGB_Hz		6.599M
+	D01_PhaseMargin_deg		123.7
+	D01_GainMargin_dB		87.78
+	D01_DC_LoopGain_dB		80.52
+	D10_PSRR_DC_dB		70.88
+	D10_PSRR_min_dB		2.762
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_19 - 
+	D01_UGB_Hz		10.7M
+	D01_PhaseMargin_deg		93.88
+	D01_GainMargin_dB		86.14
+	D01_DC_LoopGain_dB		76.99
+	D10_PSRR_DC_dB		69.64
+	D10_PSRR_min_dB		3.975
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_20 - 
+	D01_UGB_Hz		11.97M
+	D01_PhaseMargin_deg		82.95
+	D01_GainMargin_dB		28.73
+	D01_DC_LoopGain_dB		71.92
+	D10_PSRR_DC_dB		66.61
+	D10_PSRR_min_dB		5.446
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_21 - 
+	D01_UGB_Hz		7.119M
+	D01_PhaseMargin_deg		121
+	D01_GainMargin_dB		87.92
+	D01_DC_LoopGain_dB		84.38
+	D10_PSRR_DC_dB		86.7
+	D10_PSRR_min_dB		2.74
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_22 - 
+	D01_UGB_Hz		11.09M
+	D01_PhaseMargin_deg		92.07
+	D01_GainMargin_dB		86.19
+	D01_DC_LoopGain_dB		81.42
+	D10_PSRR_DC_dB		86.39
+	D10_PSRR_min_dB		3.971
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_23 - 
+	D01_UGB_Hz		12.47M
+	D01_PhaseMargin_deg		80.78
+	D01_GainMargin_dB		28.28
+	D01_DC_LoopGain_dB		77.57
+	D10_PSRR_DC_dB		80.35
+	D10_PSRR_min_dB		5.468
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_24 - 
+	D01_UGB_Hz		7.399M
+	D01_PhaseMargin_deg		119.9
+	D01_GainMargin_dB		88.53
+	D01_DC_LoopGain_dB		85.52
+	D10_PSRR_DC_dB		66.71
+	D10_PSRR_min_dB		2.744
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_25 - 
+	D01_UGB_Hz		11.34M
+	D01_PhaseMargin_deg		91.45
+	D01_GainMargin_dB		86.77
+	D01_DC_LoopGain_dB		82.88
+	D10_PSRR_DC_dB		65.48
+	D10_PSRR_min_dB		3.973
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_26 - 
+	D01_UGB_Hz		12.73M
+	D01_PhaseMargin_deg		80.25
+	D01_GainMargin_dB		28.53
+	D01_DC_LoopGain_dB		79.33
+	D10_PSRR_DC_dB		64.75
+	D10_PSRR_min_dB		5.473
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_27 - 
+	D01_UGB_Hz		3.57M
+	D01_PhaseMargin_deg		134.6
+	D01_GainMargin_dB		88.58
+	D01_DC_LoopGain_dB		80.38
+	D10_PSRR_DC_dB		70.28
+	D10_PSRR_min_dB		3.196
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_28 - 
+	D01_UGB_Hz		9.291M
+	D01_PhaseMargin_deg		102.5
+	D01_GainMargin_dB		87.22
+	D01_DC_LoopGain_dB		76.71
+	D10_PSRR_DC_dB		68.99
+	D10_PSRR_min_dB		4.405
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_29 - 
+	D01_UGB_Hz		10.68M
+	D01_PhaseMargin_deg		90.67
+	D01_GainMargin_dB		32.18
+	D01_DC_LoopGain_dB		71.13
+	D10_PSRR_DC_dB		65.13
+	D10_PSRR_min_dB		5.847
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_30 - 
+	D01_UGB_Hz		4.098M
+	D01_PhaseMargin_deg		134.1
+	D01_GainMargin_dB		88.74
+	D01_DC_LoopGain_dB		84.52
+	D10_PSRR_DC_dB		87.22
+	D10_PSRR_min_dB		3.168
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_31 - 
+	D01_UGB_Hz		9.717M
+	D01_PhaseMargin_deg		100.5
+	D01_GainMargin_dB		87.32
+	D01_DC_LoopGain_dB		81.51
+	D10_PSRR_DC_dB		86.7
+	D10_PSRR_min_dB		4.391
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_32 - 
+	D01_UGB_Hz		11.24M
+	D01_PhaseMargin_deg		88.09
+	D01_GainMargin_dB		31.41
+	D01_DC_LoopGain_dB		77.62
+	D10_PSRR_DC_dB		79.71
+	D10_PSRR_min_dB		5.861
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_33 - 
+	D01_UGB_Hz		4.394M
+	D01_PhaseMargin_deg		133.6
+	D01_GainMargin_dB		89.2
+	D01_DC_LoopGain_dB		85.88
+	D10_PSRR_DC_dB		65.53
+	D10_PSRR_min_dB		3.16
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_34 - 
+	D01_UGB_Hz		9.923M
+	D01_PhaseMargin_deg		99.86
+	D01_GainMargin_dB		87.75
+	D01_DC_LoopGain_dB		83.18
+	D10_PSRR_DC_dB		64.32
+	D10_PSRR_min_dB		4.396
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_35 - 
+	D01_UGB_Hz		11.46M
+	D01_PhaseMargin_deg		87.53
+	D01_GainMargin_dB		31.57
+	D01_DC_LoopGain_dB		79.6
+	D10_PSRR_DC_dB		63.59
+	D10_PSRR_min_dB		5.878
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_36 - 
+	D01_UGB_Hz		7.687M
+	D01_PhaseMargin_deg		120
+	D01_GainMargin_dB		87.09
+	D01_DC_LoopGain_dB		80.49
+	D10_PSRR_DC_dB		71.59
+	D10_PSRR_min_dB		2.902
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_37 - 
+	D01_UGB_Hz		11.64M
+	D01_PhaseMargin_deg		93.02
+	D01_GainMargin_dB		85.18
+	D01_DC_LoopGain_dB		76.99
+	D10_PSRR_DC_dB		70.4
+	D10_PSRR_min_dB		4.101
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_38 - 
+	D01_UGB_Hz		12.91M
+	D01_PhaseMargin_deg		82.71
+	D01_GainMargin_dB		29.67
+	D01_DC_LoopGain_dB		72.13
+	D10_PSRR_DC_dB		67.67
+	D10_PSRR_min_dB		5.576
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_39 - 
+	D01_UGB_Hz		8.175M
+	D01_PhaseMargin_deg		117.8
+	D01_GainMargin_dB		87.25
+	D01_DC_LoopGain_dB		84.07
+	D10_PSRR_DC_dB		85.66
+	D10_PSRR_min_dB		2.867
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_40 - 
+	D01_UGB_Hz		12.06M
+	D01_PhaseMargin_deg		91.35
+	D01_GainMargin_dB		85.24
+	D01_DC_LoopGain_dB		81.1
+	D10_PSRR_DC_dB		85.14
+	D10_PSRR_min_dB		4.082
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_41 - 
+	D01_UGB_Hz		13.43M
+	D01_PhaseMargin_deg		80.79
+	D01_GainMargin_dB		29.31
+	D01_DC_LoopGain_dB		77.18
+	D10_PSRR_DC_dB		80.26
+	D10_PSRR_min_dB		5.576
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_42 - 
+	D01_UGB_Hz		8.481M
+	D01_PhaseMargin_deg		116.8
+	D01_GainMargin_dB		87.97
+	D01_DC_LoopGain_dB		84.94
+	D10_PSRR_DC_dB		68.48
+	D10_PSRR_min_dB		2.862
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_43 - 
+	D01_UGB_Hz		12.34M
+	D01_PhaseMargin_deg		90.77
+	D01_GainMargin_dB		85.87
+	D01_DC_LoopGain_dB		82.29
+	D10_PSRR_DC_dB		67.39
+	D10_PSRR_min_dB		4.098
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_44 - 
+	D01_UGB_Hz		13.73M
+	D01_PhaseMargin_deg		80.29
+	D01_GainMargin_dB		29.59
+	D01_DC_LoopGain_dB		78.68
+	D10_PSRR_DC_dB		67.01
+	D10_PSRR_min_dB		5.606
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_45 - 
+	D01_UGB_Hz		5.922M
+	D01_PhaseMargin_deg		128
+	D01_GainMargin_dB		87.86
+	D01_DC_LoopGain_dB		80.48
+	D10_PSRR_DC_dB		70.98
+	D10_PSRR_min_dB		3.058
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_46 - 
+	D01_UGB_Hz		10.52M
+	D01_PhaseMargin_deg		97.34
+	D01_GainMargin_dB		86.27
+	D01_DC_LoopGain_dB		76.92
+	D10_PSRR_DC_dB		69.74
+	D10_PSRR_min_dB		4.291
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_47 - 
+	D01_UGB_Hz		11.82M
+	D01_PhaseMargin_deg		86.43
+	D01_GainMargin_dB		30.91
+	D01_DC_LoopGain_dB		71.78
+	D10_PSRR_DC_dB		66.63
+	D10_PSRR_min_dB		5.737
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_48 - 
+	D01_UGB_Hz		6.546M
+	D01_PhaseMargin_deg		125.1
+	D01_GainMargin_dB		88
+	D01_DC_LoopGain_dB		84.33
+	D10_PSRR_DC_dB		87.12
+	D10_PSRR_min_dB		3.046
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_49 - 
+	D01_UGB_Hz		10.93M
+	D01_PhaseMargin_deg		95.52
+	D01_GainMargin_dB		86.33
+	D01_DC_LoopGain_dB		81.35
+	D10_PSRR_DC_dB		86.66
+	D10_PSRR_min_dB		4.27
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_50 - 
+	D01_UGB_Hz		12.35M
+	D01_PhaseMargin_deg		84.25
+	D01_GainMargin_dB		30.76
+	D01_DC_LoopGain_dB		77.46
+	D10_PSRR_DC_dB		80.23
+	D10_PSRR_min_dB		5.757
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_51 - 
+	D01_UGB_Hz		6.858M
+	D01_PhaseMargin_deg		124
+	D01_GainMargin_dB		88.63
+	D01_DC_LoopGain_dB		85.45
+	D10_PSRR_DC_dB		66.74
+	D10_PSRR_min_dB		3.053
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_52 - 
+	D01_UGB_Hz		11.18M
+	D01_PhaseMargin_deg		94.93
+	D01_GainMargin_dB		86.91
+	D01_DC_LoopGain_dB		82.78
+	D10_PSRR_DC_dB		65.57
+	D10_PSRR_min_dB		4.262
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_53 - 
+	D01_UGB_Hz		12.61M
+	D01_PhaseMargin_deg		83.73
+	D01_GainMargin_dB		30.8
+	D01_DC_LoopGain_dB		79.2
+	D10_PSRR_DC_dB		64.97
+	D10_PSRR_min_dB		5.762
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_54 - 
+	D01_UGB_Hz		3.441M
+	D01_PhaseMargin_deg		132.2
+	D01_GainMargin_dB		88.71
+	D01_DC_LoopGain_dB		80.35
+	D10_PSRR_DC_dB		70.35
+	D10_PSRR_min_dB		3.494
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_55 - 
+	D01_UGB_Hz		8.902M
+	D01_PhaseMargin_deg		106.5
+	D01_GainMargin_dB		87.41
+	D01_DC_LoopGain_dB		76.65
+	D10_PSRR_DC_dB		69.07
+	D10_PSRR_min_dB		4.714
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_56 - 
+	D01_UGB_Hz		10.35M
+	D01_PhaseMargin_deg		94.59
+	D01_GainMargin_dB		85.77
+	D01_DC_LoopGain_dB		71.01
+	D10_PSRR_DC_dB		64.48
+	D10_PSRR_min_dB		6.121
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_57 - 
+	D01_UGB_Hz		3.737M
+	D01_PhaseMargin_deg		132.5
+	D01_GainMargin_dB		88.87
+	D01_DC_LoopGain_dB		84.47
+	D10_PSRR_DC_dB		87.66
+	D10_PSRR_min_dB		3.476
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_58 - 
+	D01_UGB_Hz		9.354M
+	D01_PhaseMargin_deg		104.5
+	D01_GainMargin_dB		87.52
+	D01_DC_LoopGain_dB		81.43
+	D10_PSRR_DC_dB		87.07
+	D10_PSRR_min_dB		4.71
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_59 - 
+	D01_UGB_Hz		10.94M
+	D01_PhaseMargin_deg		92.04
+	D01_GainMargin_dB		85.79
+	D01_DC_LoopGain_dB		77.49
+	D10_PSRR_DC_dB		79.65
+	D10_PSRR_min_dB		6.147
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_60 - 
+	D01_UGB_Hz		3.88M
+	D01_PhaseMargin_deg		132.8
+	D01_GainMargin_dB		89.34
+	D01_DC_LoopGain_dB		85.79
+	D10_PSRR_DC_dB		65.54
+	D10_PSRR_min_dB		3.475
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_61 - 
+	D01_UGB_Hz		9.565M
+	D01_PhaseMargin_deg		103.9
+	D01_GainMargin_dB		87.97
+	D01_DC_LoopGain_dB		83.06
+	D10_PSRR_DC_dB		64.37
+	D10_PSRR_min_dB		4.721
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_62 - 
+	D01_UGB_Hz		11.17M
+	D01_PhaseMargin_deg		91.5
+	D01_GainMargin_dB		86.2
+	D01_DC_LoopGain_dB		79.44
+	D10_PSRR_DC_dB		63.77
+	D10_PSRR_min_dB		6.167
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_63 - 
+	D01_UGB_Hz		6.964M
+	D01_PhaseMargin_deg		124.7
+	D01_GainMargin_dB		87.26
+	D01_DC_LoopGain_dB		80.46
+	D10_PSRR_DC_dB		71.7
+	D10_PSRR_min_dB		3.219
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_64 - 
+	D01_UGB_Hz		11.38M
+	D01_PhaseMargin_deg		97.16
+	D01_GainMargin_dB		85.47
+	D01_DC_LoopGain_dB		76.93
+	D10_PSRR_DC_dB		70.51
+	D10_PSRR_min_dB		4.441
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_65 - 
+	D01_UGB_Hz		12.69M
+	D01_PhaseMargin_deg		86.8
+	D01_GainMargin_dB		32.79
+	D01_DC_LoopGain_dB		72.02
+	D10_PSRR_DC_dB		67.71
+	D10_PSRR_min_dB		5.892
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_66 - 
+	D01_UGB_Hz		7.497M
+	D01_PhaseMargin_deg		122.5
+	D01_GainMargin_dB		87.44
+	D01_DC_LoopGain_dB		84.02
+	D10_PSRR_DC_dB		85.85
+	D10_PSRR_min_dB		3.197
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_67 - 
+	D01_UGB_Hz		11.82M
+	D01_PhaseMargin_deg		95.48
+	D01_GainMargin_dB		85.56
+	D01_DC_LoopGain_dB		81.02
+	D10_PSRR_DC_dB		85.2
+	D10_PSRR_min_dB		4.436
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_68 - 
+	D01_UGB_Hz		13.23M
+	D01_PhaseMargin_deg		84.89
+	D01_GainMargin_dB		32.11
+	D01_DC_LoopGain_dB		77.06
+	D10_PSRR_DC_dB		79.94
+	D10_PSRR_min_dB		5.906
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_69 - 
+	D01_UGB_Hz		7.829M
+	D01_PhaseMargin_deg		121.5
+	D01_GainMargin_dB		88.19
+	D01_DC_LoopGain_dB		84.85
+	D10_PSRR_DC_dB		68.61
+	D10_PSRR_min_dB		3.205
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_70 - 
+	D01_UGB_Hz		12.1M
+	D01_PhaseMargin_deg		94.93
+	D01_GainMargin_dB		86.22
+	D01_DC_LoopGain_dB		82.17
+	D10_PSRR_DC_dB		67.6
+	D10_PSRR_min_dB		4.461
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_71 - 
+	D01_UGB_Hz		13.53M
+	D01_PhaseMargin_deg		84.41
+	D01_GainMargin_dB		32.18
+	D01_DC_LoopGain_dB		78.51
+	D10_PSRR_DC_dB		67.47
+	D10_PSRR_min_dB		5.941
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_72 - 
+	D01_UGB_Hz		4.914M
+	D01_PhaseMargin_deg		131.6
+	D01_GainMargin_dB		88.01
+	D01_DC_LoopGain_dB		80.45
+	D10_PSRR_DC_dB		71.07
+	D10_PSRR_min_dB		3.384
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_73 - 
+	D01_UGB_Hz		10.2M
+	D01_PhaseMargin_deg		101.4
+	D01_GainMargin_dB		86.5
+	D01_DC_LoopGain_dB		76.86
+	D10_PSRR_DC_dB		69.84
+	D10_PSRR_min_dB		4.616
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_74 - 
+	D01_UGB_Hz		11.54M
+	D01_PhaseMargin_deg		90.47
+	D01_GainMargin_dB		34.49
+	D01_DC_LoopGain_dB		71.67
+	D10_PSRR_DC_dB		66.65
+	D10_PSRR_min_dB		6.029
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_75 - 
+	D01_UGB_Hz		5.589M
+	D01_PhaseMargin_deg		129.7
+	D01_GainMargin_dB		88.16
+	D01_DC_LoopGain_dB		84.28
+	D10_PSRR_DC_dB		87.48
+	D10_PSRR_min_dB		3.369
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_76 - 
+	D01_UGB_Hz		10.63M
+	D01_PhaseMargin_deg		99.63
+	D01_GainMargin_dB		86.58
+	D01_DC_LoopGain_dB		81.27
+	D10_PSRR_DC_dB		86.91
+	D10_PSRR_min_dB		4.588
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_77 - 
+	D01_UGB_Hz		12.09M
+	D01_PhaseMargin_deg		88.3
+	D01_GainMargin_dB		33.37
+	D01_DC_LoopGain_dB		77.34
+	D10_PSRR_DC_dB		80.08
+	D10_PSRR_min_dB		6.059
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_78 - 
+	D01_UGB_Hz		5.94M
+	D01_PhaseMargin_deg		128.7
+	D01_GainMargin_dB		88.8
+	D01_DC_LoopGain_dB		85.36
+	D10_PSRR_DC_dB		66.79
+	D10_PSRR_min_dB		3.357
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_79 - 
+	D01_UGB_Hz		10.88M
+	D01_PhaseMargin_deg		99.05
+	D01_GainMargin_dB		87.19
+	D01_DC_LoopGain_dB		82.66
+	D10_PSRR_DC_dB		65.68
+	D10_PSRR_min_dB		4.592
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_80 - 
+	D01_UGB_Hz		12.36M
+	D01_PhaseMargin_deg		87.79
+	D01_GainMargin_dB		33.91
+	D01_DC_LoopGain_dB		79.04
+	D10_PSRR_DC_dB		65.25
+	D10_PSRR_min_dB		6.072
+Design parameters: 
+	Cc		3p
+	vdd		2.97
+
+Interactive.3
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.3 completed. 
+Current time: Fri Dec  4 13:16:17 2026 

@@ -1,0 +1,662 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Dec  4 12:51:51 2026 
+Best design point: 1
+Design specs: 
+	D03_D05_VOUT_OFFSET_NL	corner	C0_0 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		68u
+	IQ_noload_A		53.57u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_0 - 
+	D08_Undershoot_mV		60.87
+	D08_Overshoot_mV		66.17
+	D03_D05_VOUT_OFFSET_NL	corner	C0_1 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		148.1u
+	IQ_noload_A		75.79u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_1 - 
+	D08_Undershoot_mV		51.2
+	D08_Overshoot_mV		57.38
+	D03_D05_VOUT_OFFSET_NL	corner	C0_2 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		320.8u
+	IQ_noload_A		115.9u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_2 - 
+	D08_Undershoot_mV		42.34
+	D08_Overshoot_mV		49.02
+	D03_D05_VOUT_OFFSET_NL	corner	C0_3 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		77.5u
+	IQ_noload_A		53.57u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_3 - 
+	D08_Undershoot_mV		60.79
+	D08_Overshoot_mV		65.7
+	D03_D05_VOUT_OFFSET_NL	corner	C0_4 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		162.6u
+	IQ_noload_A		75.8u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_4 - 
+	D08_Undershoot_mV		50.71
+	D08_Overshoot_mV		56.9
+	D03_D05_VOUT_OFFSET_NL	corner	C0_5 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		344.2u
+	IQ_noload_A		115.9u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_5 - 
+	D08_Undershoot_mV		41.99
+	D08_Overshoot_mV		48.22
+	D03_D05_VOUT_OFFSET_NL	corner	C0_6 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		100.8u
+	IQ_noload_A		53.58u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_6 - 
+	D08_Undershoot_mV		60.73
+	D08_Overshoot_mV		65.26
+	D03_D05_VOUT_OFFSET_NL	corner	C0_7 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		203.8u
+	IQ_noload_A		75.81u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_7 - 
+	D08_Undershoot_mV		50.37
+	D08_Overshoot_mV		56.49
+	D03_D05_VOUT_OFFSET_NL	corner	C0_8 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		419.5u
+	IQ_noload_A		115.9u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_8 - 
+	D08_Undershoot_mV		41.95
+	D08_Overshoot_mV		47.8
+	D03_D05_VOUT_OFFSET_NL	corner	C0_9 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		177.7u
+	IQ_noload_A		55.98u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_9 - 
+	D08_Undershoot_mV		52
+	D08_Overshoot_mV		57.66
+	D03_D05_VOUT_OFFSET_NL	corner	C0_10 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		291.9u
+	IQ_noload_A		79.05u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_10 - 
+	D08_Undershoot_mV		43.94
+	D08_Overshoot_mV		49.67
+	D03_D05_VOUT_OFFSET_NL	corner	C0_11 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		545.3u
+	IQ_noload_A		120.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_11 - 
+	D08_Undershoot_mV		36.01
+	D08_Overshoot_mV		41.93
+	D03_D05_VOUT_OFFSET_NL	corner	C0_12 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		195.8u
+	IQ_noload_A		55.98u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_12 - 
+	D08_Undershoot_mV		51.45
+	D08_Overshoot_mV		57.27
+	D03_D05_VOUT_OFFSET_NL	corner	C0_13 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		317.2u
+	IQ_noload_A		79.05u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_13 - 
+	D08_Undershoot_mV		43.65
+	D08_Overshoot_mV		49.24
+	D03_D05_VOUT_OFFSET_NL	corner	C0_14 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		584.7u
+	IQ_noload_A		120.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_14 - 
+	D08_Undershoot_mV		35.75
+	D08_Overshoot_mV		41.52
+	D03_D05_VOUT_OFFSET_NL	corner	C0_15 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		248.6u
+	IQ_noload_A		55.99u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_15 - 
+	D08_Undershoot_mV		51.06
+	D08_Overshoot_mV		56.86
+	D03_D05_VOUT_OFFSET_NL	corner	C0_16 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		396.9u
+	IQ_noload_A		79.07u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_16 - 
+	D08_Undershoot_mV		43.53
+	D08_Overshoot_mV		48.98
+	D03_D05_VOUT_OFFSET_NL	corner	C0_17 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		710.8u
+	IQ_noload_A		120.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_17 - 
+	D08_Undershoot_mV		35.72
+	D08_Overshoot_mV		41.01
+	D03_D05_VOUT_OFFSET_NL	corner	C0_18 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		121.8u
+	IQ_noload_A		54.88u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_18 - 
+	D08_Undershoot_mV		56.64
+	D08_Overshoot_mV		61.51
+	D03_D05_VOUT_OFFSET_NL	corner	C0_19 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		217.9u
+	IQ_noload_A		77.55u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_19 - 
+	D08_Undershoot_mV		47
+	D08_Overshoot_mV		53.26
+	D03_D05_VOUT_OFFSET_NL	corner	C0_20 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		426u
+	IQ_noload_A		118.3u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_20 - 
+	D08_Undershoot_mV		38.9
+	D08_Overshoot_mV		45.4
+	D03_D05_VOUT_OFFSET_NL	corner	C0_21 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		135.3u
+	IQ_noload_A		54.88u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_21 - 
+	D08_Undershoot_mV		56.47
+	D08_Overshoot_mV		61.12
+	D03_D05_VOUT_OFFSET_NL	corner	C0_22 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		237.3u
+	IQ_noload_A		77.56u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_22 - 
+	D08_Undershoot_mV		46.51
+	D08_Overshoot_mV		52.78
+	D03_D05_VOUT_OFFSET_NL	corner	C0_23 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		456.4u
+	IQ_noload_A		118.3u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_23 - 
+	D08_Undershoot_mV		38.68
+	D08_Overshoot_mV		44.69
+	D03_D05_VOUT_OFFSET_NL	corner	C0_24 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		172.8u
+	IQ_noload_A		54.89u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_24 - 
+	D08_Undershoot_mV		55.06
+	D08_Overshoot_mV		60.67
+	D03_D05_VOUT_OFFSET_NL	corner	C0_25 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		296u
+	IQ_noload_A		77.57u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_25 - 
+	D08_Undershoot_mV		46.17
+	D08_Overshoot_mV		52.37
+	D03_D05_VOUT_OFFSET_NL	corner	C0_26 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		555.7u
+	IQ_noload_A		118.3u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_26 - 
+	D08_Undershoot_mV		38.62
+	D08_Overshoot_mV		44.18
+	D03_D05_VOUT_OFFSET_NL	corner	C0_27 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		70.18u
+	IQ_noload_A		59.46u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_27 - 
+	D08_Undershoot_mV		57.19
+	D08_Overshoot_mV		61.03
+	D03_D05_VOUT_OFFSET_NL	corner	C0_28 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		152.9u
+	IQ_noload_A		84.22u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_28 - 
+	D08_Undershoot_mV		48.02
+	D08_Overshoot_mV		53.15
+	D03_D05_VOUT_OFFSET_NL	corner	C0_29 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		330.7u
+	IQ_noload_A		128.7u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_29 - 
+	D08_Undershoot_mV		39.55
+	D08_Overshoot_mV		44.92
+	D03_D05_VOUT_OFFSET_NL	corner	C0_30 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		79.86u
+	IQ_noload_A		59.46u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_30 - 
+	D08_Undershoot_mV		56.12
+	D08_Overshoot_mV		61.24
+	D03_D05_VOUT_OFFSET_NL	corner	C0_31 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		167.5u
+	IQ_noload_A		84.23u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_31 - 
+	D08_Undershoot_mV		47.83
+	D08_Overshoot_mV		52.72
+	D03_D05_VOUT_OFFSET_NL	corner	C0_32 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		354.5u
+	IQ_noload_A		128.8u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_32 - 
+	D08_Undershoot_mV		39.33
+	D08_Overshoot_mV		44.33
+	D03_D05_VOUT_OFFSET_NL	corner	C0_33 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		103.9u
+	IQ_noload_A		59.47u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_33 - 
+	D08_Undershoot_mV		55.66
+	D08_Overshoot_mV		60.85
+	D03_D05_VOUT_OFFSET_NL	corner	C0_34 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		210.1u
+	IQ_noload_A		84.24u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_34 - 
+	D08_Undershoot_mV		47.72
+	D08_Overshoot_mV		52.31
+	D03_D05_VOUT_OFFSET_NL	corner	C0_35 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		432.2u
+	IQ_noload_A		128.8u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_35 - 
+	D08_Undershoot_mV		39.25
+	D08_Overshoot_mV		43.98
+	D03_D05_VOUT_OFFSET_NL	corner	C0_36 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		180u
+	IQ_noload_A		62.08u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_36 - 
+	D08_Undershoot_mV		48.41
+	D08_Overshoot_mV		53.78
+	D03_D05_VOUT_OFFSET_NL	corner	C0_37 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		296.9u
+	IQ_noload_A		87.74u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_37 - 
+	D08_Undershoot_mV		41.14
+	D08_Overshoot_mV		46.19
+	D03_D05_VOUT_OFFSET_NL	corner	C0_38 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		561.8u
+	IQ_noload_A		133.6u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_38 - 
+	D08_Undershoot_mV		33.65
+	D08_Overshoot_mV		38.63
+	D03_D05_VOUT_OFFSET_NL	corner	C0_39 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		198.4u
+	IQ_noload_A		62.08u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_39 - 
+	D08_Undershoot_mV		47.99
+	D08_Overshoot_mV		53.44
+	D03_D05_VOUT_OFFSET_NL	corner	C0_40 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		322.7u
+	IQ_noload_A		87.75u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_40 - 
+	D08_Undershoot_mV		40.82
+	D08_Overshoot_mV		45.78
+	D03_D05_VOUT_OFFSET_NL	corner	C0_41 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		596.5u
+	IQ_noload_A		133.6u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_41 - 
+	D08_Undershoot_mV		33.39
+	D08_Overshoot_mV		38.04
+	D03_D05_VOUT_OFFSET_NL	corner	C0_42 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		252.3u
+	IQ_noload_A		62.09u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_42 - 
+	D08_Undershoot_mV		47.98
+	D08_Overshoot_mV		53.79
+	D03_D05_VOUT_OFFSET_NL	corner	C0_43 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		402.2u
+	IQ_noload_A		87.76u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_43 - 
+	D08_Undershoot_mV		40.7
+	D08_Overshoot_mV		45.38
+	D03_D05_VOUT_OFFSET_NL	corner	C0_44 - 
+	D03_Vout_V		2.402
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		725.5u
+	IQ_noload_A		133.6u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_44 - 
+	D08_Undershoot_mV		33.28
+	D08_Overshoot_mV		37.76
+	D03_D05_VOUT_OFFSET_NL	corner	C0_45 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		124.1u
+	IQ_noload_A		60.88u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_45 - 
+	D08_Undershoot_mV		52.18
+	D08_Overshoot_mV		57.36
+	D03_D05_VOUT_OFFSET_NL	corner	C0_46 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		222.8u
+	IQ_noload_A		86.13u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_46 - 
+	D08_Undershoot_mV		44.36
+	D08_Overshoot_mV		49.52
+	D03_D05_VOUT_OFFSET_NL	corner	C0_47 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		436.5u
+	IQ_noload_A		131.3u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_47 - 
+	D08_Undershoot_mV		36.42
+	D08_Overshoot_mV		41.61
+	D03_D05_VOUT_OFFSET_NL	corner	C0_48 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		137.8u
+	IQ_noload_A		60.89u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_48 - 
+	D08_Undershoot_mV		51.62
+	D08_Overshoot_mV		57.02
+	D03_D05_VOUT_OFFSET_NL	corner	C0_49 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		242.5u
+	IQ_noload_A		86.13u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_49 - 
+	D08_Undershoot_mV		44.09
+	D08_Overshoot_mV		49.06
+	D03_D05_VOUT_OFFSET_NL	corner	C0_50 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		467.4u
+	IQ_noload_A		131.3u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_50 - 
+	D08_Undershoot_mV		36.16
+	D08_Overshoot_mV		40.97
+	D03_D05_VOUT_OFFSET_NL	corner	C0_51 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		176.1u
+	IQ_noload_A		60.89u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_51 - 
+	D08_Undershoot_mV		51.17
+	D08_Overshoot_mV		57.26
+	D03_D05_VOUT_OFFSET_NL	corner	C0_52 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		302.8u
+	IQ_noload_A		86.14u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_52 - 
+	D08_Undershoot_mV		43.96
+	D08_Overshoot_mV		48.63
+	D03_D05_VOUT_OFFSET_NL	corner	C0_53 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		569.3u
+	IQ_noload_A		131.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_53 - 
+	D08_Undershoot_mV		36.06
+	D08_Overshoot_mV		40.66
+	D03_D05_VOUT_OFFSET_NL	corner	C0_54 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		72.84u
+	IQ_noload_A		67.06u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_54 - 
+	D08_Undershoot_mV		52.02
+	D08_Overshoot_mV		56.62
+	D03_D05_VOUT_OFFSET_NL	corner	C0_55 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		158.6u
+	IQ_noload_A		95.12u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_55 - 
+	D08_Undershoot_mV		44.55
+	D08_Overshoot_mV		48.72
+	D03_D05_VOUT_OFFSET_NL	corner	C0_56 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		343.5u
+	IQ_noload_A		145.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_56 - 
+	D08_Undershoot_mV		36.58
+	D08_Overshoot_mV		40.77
+	D03_D05_VOUT_OFFSET_NL	corner	C0_57 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		82.76u
+	IQ_noload_A		67.06u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_57 - 
+	D08_Undershoot_mV		51.42
+	D08_Overshoot_mV		56.22
+	D03_D05_VOUT_OFFSET_NL	corner	C0_58 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		173.8u
+	IQ_noload_A		95.13u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_58 - 
+	D08_Undershoot_mV		44.3
+	D08_Overshoot_mV		48.32
+	D03_D05_VOUT_OFFSET_NL	corner	C0_59 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		367.9u
+	IQ_noload_A		145.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_59 - 
+	D08_Undershoot_mV		36.3
+	D08_Overshoot_mV		40.19
+	D03_D05_VOUT_OFFSET_NL	corner	C0_60 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		107.8u
+	IQ_noload_A		67.07u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_60 - 
+	D08_Undershoot_mV		51.14
+	D08_Overshoot_mV		55.97
+	D03_D05_VOUT_OFFSET_NL	corner	C0_61 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		217.9u
+	IQ_noload_A		95.14u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_61 - 
+	D08_Undershoot_mV		44.15
+	D08_Overshoot_mV		47.96
+	D03_D05_VOUT_OFFSET_NL	corner	C0_62 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		448.7u
+	IQ_noload_A		145.4u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_62 - 
+	D08_Undershoot_mV		36.17
+	D08_Overshoot_mV		39.29
+	D03_D05_VOUT_OFFSET_NL	corner	C0_63 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		182.8u
+	IQ_noload_A		69.93u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_63 - 
+	D08_Undershoot_mV		44.75
+	D08_Overshoot_mV		49.42
+	D03_D05_VOUT_OFFSET_NL	corner	C0_64 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		303.4u
+	IQ_noload_A		98.97u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_64 - 
+	D08_Undershoot_mV		38
+	D08_Overshoot_mV		42.14
+	D03_D05_VOUT_OFFSET_NL	corner	C0_65 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		571.3u
+	IQ_noload_A		150.7u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_65 - 
+	D08_Undershoot_mV		30.54
+	D08_Overshoot_mV		34.82
+	D03_D05_VOUT_OFFSET_NL	corner	C0_66 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		201.5u
+	IQ_noload_A		69.94u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_66 - 
+	D08_Undershoot_mV		44.63
+	D08_Overshoot_mV		49.12
+	D03_D05_VOUT_OFFSET_NL	corner	C0_67 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		329.7u
+	IQ_noload_A		98.98u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_67 - 
+	D08_Undershoot_mV		37.69
+	D08_Overshoot_mV		41.78
+	D03_D05_VOUT_OFFSET_NL	corner	C0_68 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		612u
+	IQ_noload_A		150.7u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_68 - 
+	D08_Undershoot_mV		30.61
+	D08_Overshoot_mV		34.49
+	D03_D05_VOUT_OFFSET_NL	corner	C0_69 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		256.9u
+	IQ_noload_A		69.95u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_69 - 
+	D08_Undershoot_mV		44.58
+	D08_Overshoot_mV		49.03
+	D03_D05_VOUT_OFFSET_NL	corner	C0_70 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		411.7u
+	IQ_noload_A		98.99u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_70 - 
+	D08_Undershoot_mV		37.51
+	D08_Overshoot_mV		39.67
+	D03_D05_VOUT_OFFSET_NL	corner	C0_71 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		745u
+	IQ_noload_A		150.7u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_71 - 
+	D08_Undershoot_mV		30.48
+	D08_Overshoot_mV		34.87
+	D03_D05_VOUT_OFFSET_NL	corner	C0_72 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		126.8u
+	IQ_noload_A		68.62u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_72 - 
+	D08_Undershoot_mV		47.82
+	D08_Overshoot_mV		52.74
+	D03_D05_VOUT_OFFSET_NL	corner	C0_73 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		228.8u
+	IQ_noload_A		97.21u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_73 - 
+	D08_Undershoot_mV		41.06
+	D08_Overshoot_mV		45.19
+	D03_D05_VOUT_OFFSET_NL	corner	C0_74 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		450u
+	IQ_noload_A		148.2u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_74 - 
+	D08_Undershoot_mV		33.59
+	D08_Overshoot_mV		37.54
+	D03_D05_VOUT_OFFSET_NL	corner	C0_75 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		140.8u
+	IQ_noload_A		68.63u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_75 - 
+	D08_Undershoot_mV		47.64
+	D08_Overshoot_mV		52.38
+	D03_D05_VOUT_OFFSET_NL	corner	C0_76 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		249.1u
+	IQ_noload_A		97.21u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_76 - 
+	D08_Undershoot_mV		40.76
+	D08_Overshoot_mV		44.77
+	D03_D05_VOUT_OFFSET_NL	corner	C0_77 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		481.7u
+	IQ_noload_A		148.2u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_77 - 
+	D08_Undershoot_mV		33.26
+	D08_Overshoot_mV		37.14
+	D03_D05_VOUT_OFFSET_NL	corner	C0_78 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		180.3u
+	IQ_noload_A		68.63u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_78 - 
+	D08_Undershoot_mV		47.64
+	D08_Overshoot_mV		52.51
+	D03_D05_VOUT_OFFSET_NL	corner	C0_79 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		311.8u
+	IQ_noload_A		97.22u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_79 - 
+	D08_Undershoot_mV		40.61
+	D08_Overshoot_mV		44.5
+	D03_D05_VOUT_OFFSET_NL	corner	C0_80 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		587.1u
+	IQ_noload_A		148.2u
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_80 - 
+	D08_Undershoot_mV		33.11
+	D08_Overshoot_mV		37.13
+Design parameters: 
+	Cc		3p
+	vdd		2.97
+
+Interactive.2
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.2 completed. 
+Current time: Fri Dec  4 12:52:28 2026 

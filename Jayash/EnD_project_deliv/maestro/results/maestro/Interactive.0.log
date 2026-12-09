@@ -1,0 +1,3491 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Dec  4 12:45:40 2026 
+Best design point: 1
+Design specs: 
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_0 - 
+	D01_UGB_Hz		1.119M
+	D01_PhaseMargin_deg		74.74
+	D01_GainMargin_dB		87.68
+	D01_DC_LoopGain_dB		83.24
+	D10_PSRR_DC_dB		74.12
+	D10_PSRR_min_dB		5.21
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_0 - 
+	D01_UGB_Hz		4.043M
+	D01_PhaseMargin_deg		135
+	D01_GainMargin_dB		88.51
+	D01_DC_LoopGain_dB		80.42
+	D10_PSRR_DC_dB		70.19
+	D10_PSRR_min_dB		2.936
+	D03_D05_VOUT_OFFSET_NL	corner	C0_0 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		68u
+	IQ_noload_A		53.57u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_0 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-564.5u
+	I_supply_A		2.054m
+	D11_LOAD_REGULATION	corner	C0_0 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_0 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_0 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_0 - 
+	D07_Vout_while_EN_low_mV		41.17
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.445
+	D07_Undershoot_at_2mA_mV		61.29
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_0 - 
+	D08_Undershoot_mV		60.87
+	D08_Overshoot_mV		66.17
+	D09_LOAD_IMPULSE	corner	C0_0 - 
+	D09_Undershoot_mV		83.2
+	D09_Undershoot_pct		3.467
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_1 - 
+	D01_UGB_Hz		1.536M
+	D01_PhaseMargin_deg		77.97
+	D01_GainMargin_dB		86.31
+	D01_DC_LoopGain_dB		81.44
+	D10_PSRR_DC_dB		75.06
+	D10_PSRR_min_dB		6.251
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_1 - 
+	D01_UGB_Hz		9.526M
+	D01_PhaseMargin_deg		99.1
+	D01_GainMargin_dB		87.12
+	D01_DC_LoopGain_dB		76.78
+	D10_PSRR_DC_dB		68.9
+	D10_PSRR_min_dB		4.121
+	D03_D05_VOUT_OFFSET_NL	corner	C0_1 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		148.1u
+	IQ_noload_A		75.79u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_1 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-712.5u
+	I_supply_A		2.076m
+	D11_LOAD_REGULATION	corner	C0_1 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_1 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_1 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_1 - 
+	D07_Vout_while_EN_low_mV		51.97
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.47
+	D07_Undershoot_at_2mA_mV		51.46
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_1 - 
+	D09_LOAD_IMPULSE	corner	C0_1 - 
+	D09_Undershoot_mV		83.3
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_2 - 
+	D01_UGB_Hz		2.137M
+	D01_PhaseMargin_deg		81.55
+	D01_GainMargin_dB		43.82
+	D01_DC_LoopGain_dB		78.57
+	D10_PSRR_DC_dB		74.03
+	D10_PSRR_min_dB		7.292
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_2 - 
+	D01_UGB_Hz		10.88M
+	D01_PhaseMargin_deg		87.23
+	D01_GainMargin_dB		30.02
+	D01_DC_LoopGain_dB		71.28
+	D10_PSRR_DC_dB		65.38
+	D10_PSRR_min_dB		5.58
+	D03_D05_VOUT_OFFSET_NL	corner	C0_2 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		320.8u
+	IQ_noload_A		115.9u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_2 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-939.7u
+	I_supply_A		2.116m
+	D11_LOAD_REGULATION	corner	C0_2 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_2 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_2 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_2 - 
+	D07_Vout_while_EN_low_mV		70.55
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.492
+	D07_Undershoot_at_2mA_mV		42.32
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_2 - 
+	D08_Undershoot_mV		42.34
+	D08_Overshoot_mV		49.02
+	D09_LOAD_IMPULSE	corner	C0_2 - 
+	D09_Undershoot_mV		83.39
+	D09_Undershoot_pct		3.475
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_3 - 
+	D01_UGB_Hz		1.123M
+	D01_PhaseMargin_deg		74.86
+	D01_GainMargin_dB		88.18
+	D01_DC_LoopGain_dB		83.35
+	D10_PSRR_DC_dB		72.55
+	D10_PSRR_min_dB		5.226
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_3 - 
+	D01_UGB_Hz		4.915M
+	D01_PhaseMargin_deg		131.9
+	D01_GainMargin_dB		88.67
+	D01_DC_LoopGain_dB		84.56
+	D10_PSRR_DC_dB		86.73
+	D10_PSRR_min_dB		2.895
+	D03_D05_VOUT_OFFSET_NL	corner	C0_3 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		77.5u
+	IQ_noload_A		53.57u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_3 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-557.9u
+	I_supply_A		2.054m
+	D11_LOAD_REGULATION	corner	C0_3 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_3 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_3 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_3 - 
+	D07_Vout_while_EN_low_mV		41.48
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.445
+	D07_Undershoot_at_2mA_mV		61.12
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_3 - 
+	D08_Undershoot_mV		60.79
+	D08_Overshoot_mV		65.7
+	D09_LOAD_IMPULSE	corner	C0_3 - 
+	D09_Undershoot_mV		83.23
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_4 - 
+	D01_UGB_Hz		1.543M
+	D01_PhaseMargin_deg		78.14
+	D01_GainMargin_dB		86.9
+	D01_DC_LoopGain_dB		81.64
+	D10_PSRR_DC_dB		71.54
+	D10_PSRR_min_dB		6.272
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_4 - 
+	D01_UGB_Hz		9.929M
+	D01_PhaseMargin_deg		97.07
+	D01_GainMargin_dB		87.21
+	D01_DC_LoopGain_dB		81.58
+	D10_PSRR_DC_dB		86.33
+	D10_PSRR_min_dB		4.093
+	D03_D05_VOUT_OFFSET_NL	corner	C0_4 - 
+	D03_D05_VOUT_OFFSET_FL	corner	C0_4 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-696.8u
+	I_supply_A		2.076m
+	D11_LOAD_REGULATION	corner	C0_4 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_4 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_4 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_4 - 
+	D07_Vout_while_EN_low_mV		52
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.477
+	D07_Undershoot_at_2mA_mV		50.69
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_4 - 
+	D08_Undershoot_mV		50.71
+	D08_Overshoot_mV		56.9
+	D09_LOAD_IMPULSE	corner	C0_4 - 
+	D09_Undershoot_mV		83.34
+	D09_Undershoot_pct		3.472
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_5 - 
+	D01_UGB_Hz		2.15M
+	D01_PhaseMargin_deg		81.77
+	D01_GainMargin_dB		45.08
+	D01_DC_LoopGain_dB		78.87
+	D10_PSRR_DC_dB		68.77
+	D10_PSRR_min_dB		7.319
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_5 - 
+	D01_UGB_Hz		11.41M
+	D01_PhaseMargin_deg		84.66
+	D01_GainMargin_dB		29.59
+	D01_DC_LoopGain_dB		77.73
+	D10_PSRR_DC_dB		79.77
+	D10_PSRR_min_dB		5.578
+	D03_D05_VOUT_OFFSET_NL	corner	C0_5 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		344.2u
+	IQ_noload_A		115.9u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_5 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-906.8u
+	I_supply_A		2.116m
+	D11_LOAD_REGULATION	corner	C0_5 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_5 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_5 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_5 - 
+	D07_Vout_while_EN_low_mV		70.69
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.522
+	D07_Undershoot_at_2mA_mV		42.08
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_5 - 
+	D08_Undershoot_mV		41.99
+	D08_Overshoot_mV		48.22
+	D09_LOAD_IMPULSE	corner	C0_5 - 
+	D09_Undershoot_mV		83.44
+	D09_Undershoot_pct		3.477
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_6 - 
+	D01_UGB_Hz		1.125M
+	D01_PhaseMargin_deg		74.99
+	D01_GainMargin_dB		89.02
+	D01_DC_LoopGain_dB		81.86
+	D10_PSRR_DC_dB		69.03
+	D10_PSRR_min_dB		5.247
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_6 - 
+	D01_UGB_Hz		5.272M
+	D01_PhaseMargin_deg		130.4
+	D01_GainMargin_dB		89.12
+	D01_DC_LoopGain_dB		85.95
+	D10_PSRR_DC_dB		65.53
+	D10_PSRR_min_dB		2.878
+	D03_D05_VOUT_OFFSET_NL	corner	C0_6 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		100.8u
+	IQ_noload_A		53.58u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_6 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-617.7u
+	I_supply_A		2.054m
+	D11_LOAD_REGULATION	corner	C0_6 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_6 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_6 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_6 - 
+	D07_Vout_while_EN_low_mV		41.33
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.444
+	D07_Undershoot_at_2mA_mV		61
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_6 - 
+	D08_Undershoot_mV		60.73
+	D08_Overshoot_mV		65.26
+	D09_LOAD_IMPULSE	corner	C0_6 - 
+	D09_Undershoot_mV		83.27
+	D09_Undershoot_pct		3.47
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_7 - 
+	D01_UGB_Hz		1.547M
+	D01_PhaseMargin_deg		78.32
+	D01_GainMargin_dB		87.63
+	D01_DC_LoopGain_dB		80.23
+	D10_PSRR_DC_dB		66.13
+	D10_PSRR_min_dB		6.295
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_7 - 
+	D01_UGB_Hz		10.13M
+	D01_PhaseMargin_deg		96.43
+	D01_GainMargin_dB		87.64
+	D01_DC_LoopGain_dB		83.28
+	D10_PSRR_DC_dB		64.28
+	D10_PSRR_min_dB		4.092
+	D03_D05_VOUT_OFFSET_NL	corner	C0_7 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		203.8u
+	IQ_noload_A		75.81u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_7 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-757.6u
+	I_supply_A		2.076m
+	D11_LOAD_REGULATION	corner	C0_7 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_7 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_7 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_7 - 
+	D07_Vout_while_EN_low_mV		51.92
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.48
+	D07_Undershoot_at_2mA_mV		50.32
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_7 - 
+	D08_Undershoot_mV		50.37
+	D08_Overshoot_mV		56.49
+	D09_LOAD_IMPULSE	corner	C0_7 - 
+	D09_Undershoot_mV		83.38
+	D09_Undershoot_pct		3.474
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_8 - 
+	D01_UGB_Hz		2.156M
+	D01_PhaseMargin_deg		81.97
+	D01_GainMargin_dB		45.81
+	D01_DC_LoopGain_dB		77.58
+	D10_PSRR_DC_dB		61.85
+	D10_PSRR_min_dB		7.343
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_8 - 
+	D01_UGB_Hz		11.63M
+	D01_PhaseMargin_deg		84.1
+	D01_GainMargin_dB		30.23
+	D01_DC_LoopGain_dB		79.73
+	D10_PSRR_DC_dB		63.43
+	D10_PSRR_min_dB		5.591
+	D03_D05_VOUT_OFFSET_NL	corner	C0_8 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		419.5u
+	IQ_noload_A		115.9u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_8 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-965.6u
+	I_supply_A		2.116m
+	D11_LOAD_REGULATION	corner	C0_8 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_8 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_8 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_8 - 
+	D07_Vout_while_EN_low_mV		70.47
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.535
+	D07_Undershoot_at_2mA_mV		42.03
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_8 - 
+	D08_Undershoot_mV		41.95
+	D08_Overshoot_mV		47.8
+	D09_LOAD_IMPULSE	corner	C0_8 - 
+	D09_Undershoot_mV		83.48
+	D09_Undershoot_pct		3.478
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_9 - 
+	D01_UGB_Hz		1.238M
+	D01_PhaseMargin_deg		77.22
+	D01_GainMargin_dB		86.07
+	D01_DC_LoopGain_dB		82.53
+	D10_PSRR_DC_dB		73.99
+	D10_PSRR_min_dB		5.513
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_9 - 
+	D01_UGB_Hz		8.118M
+	D01_PhaseMargin_deg		116.2
+	D01_GainMargin_dB		86.99
+	D01_DC_LoopGain_dB		80.52
+	D10_PSRR_DC_dB		71.48
+	D10_PSRR_min_dB		2.637
+	D03_D05_VOUT_OFFSET_NL	corner	C0_9 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		177.7u
+	IQ_noload_A		55.98u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_9 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-402.9u
+	I_supply_A		2.056m
+	D11_LOAD_REGULATION	corner	C0_9 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_9 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_9 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_9 - 
+	D07_Vout_while_EN_low_mV		53.87
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.438
+	D07_Undershoot_at_2mA_mV		51.88
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_9 - 
+	D08_Undershoot_mV		52
+	D08_Overshoot_mV		57.66
+	D09_LOAD_IMPULSE	corner	C0_9 - 
+	D09_Undershoot_mV		83
+	D09_Undershoot_pct		3.458
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_10 - 
+	D01_UGB_Hz		1.723M
+	D01_PhaseMargin_deg		80.74
+	D01_GainMargin_dB		84.12
+	D01_DC_LoopGain_dB		80.58
+	D10_PSRR_DC_dB		74.44
+	D10_PSRR_min_dB		6.591
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_10 - 
+	D01_UGB_Hz		11.76M
+	D01_PhaseMargin_deg		89.56
+	D01_GainMargin_dB		85.03
+	D01_DC_LoopGain_dB		77.05
+	D10_PSRR_DC_dB		70.29
+	D10_PSRR_min_dB		3.799
+	D03_D05_VOUT_OFFSET_NL	corner	C0_10 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		291.9u
+	IQ_noload_A		79.05u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_10 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-499.2u
+	I_supply_A		2.079m
+	D11_LOAD_REGULATION	corner	C0_10 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_10 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_10 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_10 - 
+	D07_Vout_while_EN_low_mV		65.67
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.466
+	D07_Undershoot_at_2mA_mV		44.06
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_10 - 
+	D08_Undershoot_mV		43.94
+	D08_Overshoot_mV		49.67
+	D09_LOAD_IMPULSE	corner	C0_10 - 
+	D09_Undershoot_mV		83.14
+	D09_Undershoot_pct		3.464
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_11 - 
+	D01_UGB_Hz		2.435M
+	D01_PhaseMargin_deg		84.1
+	D01_GainMargin_dB		41.74
+	D01_DC_LoopGain_dB		77.14
+	D10_PSRR_DC_dB		73.85
+	D10_PSRR_min_dB		7.658
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_11 - 
+	D01_UGB_Hz		13.01M
+	D01_PhaseMargin_deg		79.23
+	D01_GainMargin_dB		27.78
+	D01_DC_LoopGain_dB		72.26
+	D10_PSRR_DC_dB		67.64
+	D10_PSRR_min_dB		5.278
+	D03_D05_VOUT_OFFSET_NL	corner	C0_11 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		545.3u
+	IQ_noload_A		120.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_11 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-637.4u
+	I_supply_A		2.12m
+	D11_LOAD_REGULATION	corner	C0_11 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_11 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_11 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_11 - 
+	D07_Vout_while_EN_low_mV		85.66
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.499
+	D07_Undershoot_at_2mA_mV		36.07
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_11 - 
+	D08_Undershoot_mV		36.01
+	D08_Overshoot_mV		41.93
+	D09_LOAD_IMPULSE	corner	C0_11 - 
+	D09_Undershoot_mV		83.26
+	D09_Undershoot_pct		3.469
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_12 - 
+	D01_UGB_Hz		1.243M
+	D01_PhaseMargin_deg		77.38
+	D01_GainMargin_dB		86.82
+	D01_DC_LoopGain_dB		82.53
+	D10_PSRR_DC_dB		69.84
+	D10_PSRR_min_dB		5.54
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_12 - 
+	D01_UGB_Hz		8.565M
+	D01_PhaseMargin_deg		114
+	D01_GainMargin_dB		87.14
+	D01_DC_LoopGain_dB		84.11
+	D10_PSRR_DC_dB		85.37
+	D10_PSRR_min_dB		2.586
+	D03_D05_VOUT_OFFSET_NL	corner	C0_12 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		195.8u
+	IQ_noload_A		55.98u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_12 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-397.6u
+	I_supply_A		2.056m
+	D11_LOAD_REGULATION	corner	C0_12 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_12 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_12 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_12 - 
+	D07_Vout_while_EN_low_mV		54.1
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.439
+	D07_Undershoot_at_2mA_mV		51.33
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_12 - 
+	D08_Undershoot_mV		51.45
+	D08_Overshoot_mV		57.27
+	D09_LOAD_IMPULSE	corner	C0_12 - 
+	D09_Undershoot_mV		83.04
+	D09_Undershoot_pct		3.46
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_13 - 
+	D01_UGB_Hz		1.733M
+	D01_PhaseMargin_deg		80.95
+	D01_GainMargin_dB		84.85
+	D01_DC_LoopGain_dB		80.67
+	D10_PSRR_DC_dB		68.4
+	D10_PSRR_min_dB		6.622
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_13 - 
+	D01_UGB_Hz		12.17M
+	D01_PhaseMargin_deg		87.89
+	D01_GainMargin_dB		85.07
+	D01_DC_LoopGain_dB		81.17
+	D10_PSRR_DC_dB		85.01
+	D10_PSRR_min_dB		3.762
+	D03_D05_VOUT_OFFSET_NL	corner	C0_13 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		317.2u
+	IQ_noload_A		79.05u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_13 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-486.6u
+	I_supply_A		2.079m
+	D11_LOAD_REGULATION	corner	C0_13 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_13 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_13 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_13 - 
+	D07_Vout_while_EN_low_mV		65.65
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.469
+	D07_Undershoot_at_2mA_mV		43.76
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_13 - 
+	D08_Undershoot_mV		43.65
+	D08_Overshoot_mV		49.24
+	D09_LOAD_IMPULSE	corner	C0_13 - 
+	D09_Undershoot_mV		83.18
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_14 - 
+	D01_UGB_Hz		2.451M
+	D01_PhaseMargin_deg		84.34
+	D01_GainMargin_dB		42.52
+	D01_DC_LoopGain_dB		77.35
+	D10_PSRR_DC_dB		65.65
+	D10_PSRR_min_dB		7.691
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_14 - 
+	D01_UGB_Hz		13.51M
+	D01_PhaseMargin_deg		77.31
+	D01_GainMargin_dB		27.49
+	D01_DC_LoopGain_dB		77.3
+	D10_PSRR_DC_dB		80.53
+	D10_PSRR_min_dB		5.26
+	D03_D05_VOUT_OFFSET_NL	corner	C0_14 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		584.7u
+	IQ_noload_A		120.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_14 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-610.7u
+	I_supply_A		2.12m
+	D11_LOAD_REGULATION	corner	C0_14 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_14 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_14 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_14 - 
+	D07_Vout_while_EN_low_mV		85.8
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.512
+	D07_Undershoot_at_2mA_mV		35.85
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_14 - 
+	D08_Undershoot_mV		35.75
+	D08_Overshoot_mV		41.52
+	D09_LOAD_IMPULSE	corner	C0_14 - 
+	D09_Undershoot_mV		83.32
+	D09_Undershoot_pct		3.472
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_15 - 
+	D01_UGB_Hz		1.246M
+	D01_PhaseMargin_deg		77.52
+	D01_GainMargin_dB		87.38
+	D01_DC_LoopGain_dB		80.86
+	D10_PSRR_DC_dB		64.28
+	D10_PSRR_min_dB		5.562
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_15 - 
+	D01_UGB_Hz		8.86M
+	D01_PhaseMargin_deg		113
+	D01_GainMargin_dB		87.86
+	D01_DC_LoopGain_dB		85.02
+	D10_PSRR_DC_dB		68.4
+	D10_PSRR_min_dB		2.564
+	D03_D05_VOUT_OFFSET_NL	corner	C0_15 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		248.6u
+	IQ_noload_A		55.99u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_15 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-444.1u
+	I_supply_A		2.056m
+	D11_LOAD_REGULATION	corner	C0_15 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_15 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_15 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_15 - 
+	D07_Vout_while_EN_low_mV		53.94
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.439
+	D07_Undershoot_at_2mA_mV		51.29
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_15 - 
+	D08_Undershoot_mV		51.06
+	D08_Overshoot_mV		56.86
+	D09_LOAD_IMPULSE	corner	C0_15 - 
+	D09_Undershoot_mV		83.12
+	D09_Undershoot_pct		3.463
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_16 - 
+	D01_UGB_Hz		1.737M
+	D01_PhaseMargin_deg		81.13
+	D01_GainMargin_dB		85.23
+	D01_DC_LoopGain_dB		79.11
+	D10_PSRR_DC_dB		61.75
+	D10_PSRR_min_dB		6.645
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_16 - 
+	D01_UGB_Hz		12.45M
+	D01_PhaseMargin_deg		87.29
+	D01_GainMargin_dB		85.68
+	D01_DC_LoopGain_dB		82.39
+	D10_PSRR_DC_dB		67.22
+	D10_PSRR_min_dB		3.765
+	D03_D05_VOUT_OFFSET_NL	corner	C0_16 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		396.9u
+	IQ_noload_A		79.07u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_16 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-533u
+	I_supply_A		2.079m
+	D11_LOAD_REGULATION	corner	C0_16 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_16 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_16 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_16 - 
+	D07_Vout_while_EN_low_mV		65.75
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.472
+	D07_Undershoot_at_2mA_mV		43.63
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_16 - 
+	D08_Undershoot_mV		43.53
+	D08_Overshoot_mV		48.98
+	D09_LOAD_IMPULSE	corner	C0_16 - 
+	D09_Undershoot_mV		83.26
+	D09_Undershoot_pct		3.469
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_17 - 
+	D01_UGB_Hz		2.458M
+	D01_PhaseMargin_deg		84.54
+	D01_GainMargin_dB		42.83
+	D01_DC_LoopGain_dB		75.99
+	D10_PSRR_DC_dB		58.07
+	D10_PSRR_min_dB		7.713
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_17 - 
+	D01_UGB_Hz		13.81M
+	D01_PhaseMargin_deg		76.79
+	D01_GainMargin_dB		27.42
+	D01_DC_LoopGain_dB		78.81
+	D10_PSRR_DC_dB		66.64
+	D10_PSRR_min_dB		5.282
+	D03_D05_VOUT_OFFSET_NL	corner	C0_17 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		710.8u
+	IQ_noload_A		120.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_17 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-652.9u
+	I_supply_A		2.12m
+	D11_LOAD_REGULATION	corner	C0_17 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_17 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_17 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_17 - 
+	D07_Vout_while_EN_low_mV		86.2
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.518
+	D07_Undershoot_at_2mA_mV		35.76
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_17 - 
+	D08_Undershoot_mV		35.72
+	D08_Overshoot_mV		41.01
+	D09_LOAD_IMPULSE	corner	C0_17 - 
+	D09_Undershoot_mV		83.38
+	D09_Undershoot_pct		3.474
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_18 - 
+	D01_UGB_Hz		1.18M
+	D01_PhaseMargin_deg		76.02
+	D01_GainMargin_dB		86.89
+	D01_DC_LoopGain_dB		82.94
+	D10_PSRR_DC_dB		74.14
+	D10_PSRR_min_dB		5.363
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_18 - 
+	D01_UGB_Hz		6.599M
+	D01_PhaseMargin_deg		123.7
+	D01_GainMargin_dB		87.78
+	D01_DC_LoopGain_dB		80.52
+	D10_PSRR_DC_dB		70.88
+	D10_PSRR_min_dB		2.762
+	D03_D05_VOUT_OFFSET_NL	corner	C0_18 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		121.8u
+	IQ_noload_A		54.88u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_18 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-482.3u
+	I_supply_A		2.055m
+	D11_LOAD_REGULATION	corner	C0_18 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_18 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_18 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_18 - 
+	D07_Vout_while_EN_low_mV		47.28
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.442
+	D07_Undershoot_at_2mA_mV		56.93
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_18 - 
+	D08_Undershoot_mV		56.64
+	D08_Overshoot_mV		61.51
+	D09_LOAD_IMPULSE	corner	C0_18 - 
+	D09_Undershoot_mV		83.11
+	D09_Undershoot_pct		3.463
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_19 - 
+	D01_UGB_Hz		1.631M
+	D01_PhaseMargin_deg		79.4
+	D01_GainMargin_dB		85.27
+	D01_DC_LoopGain_dB		81.08
+	D10_PSRR_DC_dB		74.85
+	D10_PSRR_min_dB		6.423
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_19 - 
+	D01_UGB_Hz		10.7M
+	D01_PhaseMargin_deg		93.88
+	D01_GainMargin_dB		86.14
+	D01_DC_LoopGain_dB		76.99
+	D10_PSRR_DC_dB		69.64
+	D10_PSRR_min_dB		3.975
+	D03_D05_VOUT_OFFSET_NL	corner	C0_19 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		217.9u
+	IQ_noload_A		77.55u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_19 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-604.2u
+	I_supply_A		2.078m
+	D11_LOAD_REGULATION	corner	C0_19 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_19 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_19 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_19 - 
+	D07_Vout_while_EN_low_mV		58.57
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.469
+	D07_Undershoot_at_2mA_mV		47.51
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_19 - 
+	D08_Undershoot_mV		47
+	D08_Overshoot_mV		53.26
+	D09_LOAD_IMPULSE	corner	C0_19 - 
+	D09_Undershoot_mV		83.22
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_20 - 
+	D01_UGB_Hz		2.285M
+	D01_PhaseMargin_deg		82.89
+	D01_GainMargin_dB		42.23
+	D01_DC_LoopGain_dB		78.01
+	D10_PSRR_DC_dB		74.24
+	D10_PSRR_min_dB		7.476
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_20 - 
+	D01_UGB_Hz		11.97M
+	D01_PhaseMargin_deg		82.95
+	D01_GainMargin_dB		28.73
+	D01_DC_LoopGain_dB		71.92
+	D10_PSRR_DC_dB		66.61
+	D10_PSRR_min_dB		5.446
+	D03_D05_VOUT_OFFSET_NL	corner	C0_20 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		426u
+	IQ_noload_A		118.3u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_20 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-786.9u
+	I_supply_A		2.118m
+	D11_LOAD_REGULATION	corner	C0_20 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_20 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_20 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_20 - 
+	D07_Vout_while_EN_low_mV		77.41
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.5
+	D07_Undershoot_at_2mA_mV		38.98
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_20 - 
+	D08_Undershoot_mV		38.9
+	D08_Overshoot_mV		45.4
+	D09_LOAD_IMPULSE	corner	C0_20 - 
+	D09_Undershoot_mV		83.33
+	D09_Undershoot_pct		3.472
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_21 - 
+	D01_UGB_Hz		1.185M
+	D01_PhaseMargin_deg		76.16
+	D01_GainMargin_dB		87.53
+	D01_DC_LoopGain_dB		83
+	D10_PSRR_DC_dB		71.19
+	D10_PSRR_min_dB		5.384
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_21 - 
+	D01_UGB_Hz		7.119M
+	D01_PhaseMargin_deg		121
+	D01_GainMargin_dB		87.92
+	D01_DC_LoopGain_dB		84.38
+	D10_PSRR_DC_dB		86.7
+	D10_PSRR_min_dB		2.74
+	D03_D05_VOUT_OFFSET_NL	corner	C0_21 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		135.3u
+	IQ_noload_A		54.88u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_21 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-476.8u
+	I_supply_A		2.055m
+	D11_LOAD_REGULATION	corner	C0_21 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_21 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_21 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_21 - 
+	D07_Vout_while_EN_low_mV		47.02
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.442
+	D07_Undershoot_at_2mA_mV		55.36
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_21 - 
+	D08_Undershoot_mV		56.47
+	D08_Overshoot_mV		61.12
+	D09_LOAD_IMPULSE	corner	C0_21 - 
+	D09_Undershoot_mV		83.14
+	D09_Undershoot_pct		3.464
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_22 - 
+	D01_UGB_Hz		1.639M
+	D01_PhaseMargin_deg		79.6
+	D01_GainMargin_dB		85.98
+	D01_DC_LoopGain_dB		81.23
+	D10_PSRR_DC_dB		69.94
+	D10_PSRR_min_dB		6.449
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_22 - 
+	D01_UGB_Hz		11.09M
+	D01_PhaseMargin_deg		92.07
+	D01_GainMargin_dB		86.19
+	D01_DC_LoopGain_dB		81.42
+	D10_PSRR_DC_dB		86.39
+	D10_PSRR_min_dB		3.971
+	D03_D05_VOUT_OFFSET_NL	corner	C0_22 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		237.3u
+	IQ_noload_A		77.56u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_22 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-590.6u
+	I_supply_A		2.078m
+	D11_LOAD_REGULATION	corner	C0_22 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_22 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_22 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_22 - 
+	D07_Vout_while_EN_low_mV		58.44
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.473
+	D07_Undershoot_at_2mA_mV		47.24
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_22 - 
+	D08_Undershoot_mV		46.51
+	D08_Overshoot_mV		52.78
+	D09_LOAD_IMPULSE	corner	C0_22 - 
+	D09_Undershoot_mV		83.26
+	D09_Undershoot_pct		3.469
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_23 - 
+	D01_UGB_Hz		2.3M
+	D01_PhaseMargin_deg		83.13
+	D01_GainMargin_dB		43.35
+	D01_DC_LoopGain_dB		78.26
+	D10_PSRR_DC_dB		67.14
+	D10_PSRR_min_dB		7.507
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_23 - 
+	D01_UGB_Hz		12.47M
+	D01_PhaseMargin_deg		80.78
+	D01_GainMargin_dB		28.28
+	D01_DC_LoopGain_dB		77.57
+	D10_PSRR_DC_dB		80.35
+	D10_PSRR_min_dB		5.468
+	D03_D05_VOUT_OFFSET_NL	corner	C0_23 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		456.4u
+	IQ_noload_A		118.3u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_23 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-757.8u
+	I_supply_A		2.118m
+	D11_LOAD_REGULATION	corner	C0_23 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_23 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_23 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_23 - 
+	D07_Vout_while_EN_low_mV		77.77
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.519
+	D07_Undershoot_at_2mA_mV		38.79
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_23 - 
+	D08_Undershoot_mV		38.68
+	D08_Overshoot_mV		44.69
+	D09_LOAD_IMPULSE	corner	C0_23 - 
+	D09_Undershoot_mV		83.38
+	D09_Undershoot_pct		3.474
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_24 - 
+	D01_UGB_Hz		1.188M
+	D01_PhaseMargin_deg		76.3
+	D01_GainMargin_dB		88.25
+	D01_DC_LoopGain_dB		81.41
+	D10_PSRR_DC_dB		66.43
+	D10_PSRR_min_dB		5.407
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_24 - 
+	D01_UGB_Hz		7.399M
+	D01_PhaseMargin_deg		119.9
+	D01_GainMargin_dB		88.53
+	D01_DC_LoopGain_dB		85.52
+	D10_PSRR_DC_dB		66.71
+	D10_PSRR_min_dB		2.744
+	D03_D05_VOUT_OFFSET_NL	corner	C0_24 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		172.8u
+	IQ_noload_A		54.89u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_24 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-530.7u
+	I_supply_A		2.055m
+	D11_LOAD_REGULATION	corner	C0_24 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_24 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_24 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_24 - 
+	D07_Vout_while_EN_low_mV		46.85
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.441
+	D07_Undershoot_at_2mA_mV		54.91
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_24 - 
+	D08_Undershoot_mV		55.06
+	D08_Overshoot_mV		60.67
+	D09_LOAD_IMPULSE	corner	C0_24 - 
+	D09_Undershoot_mV		83.2
+	D09_Undershoot_pct		3.467
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_25 - 
+	D01_UGB_Hz		1.643M
+	D01_PhaseMargin_deg		79.78
+	D01_GainMargin_dB		86.57
+	D01_DC_LoopGain_dB		79.73
+	D10_PSRR_DC_dB		63.75
+	D10_PSRR_min_dB		6.473
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_25 - 
+	D01_UGB_Hz		11.34M
+	D01_PhaseMargin_deg		91.45
+	D01_GainMargin_dB		86.77
+	D01_DC_LoopGain_dB		82.88
+	D10_PSRR_DC_dB		65.48
+	D10_PSRR_min_dB		3.973
+	D03_D05_VOUT_OFFSET_NL	corner	C0_25 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		296u
+	IQ_noload_A		77.57u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_25 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-645.2u
+	I_supply_A		2.078m
+	D11_LOAD_REGULATION	corner	C0_25 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_25 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_25 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_25 - 
+	D07_Vout_while_EN_low_mV		58.04
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.475
+	D07_Undershoot_at_2mA_mV		47.08
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_25 - 
+	D08_Undershoot_mV		46.17
+	D08_Overshoot_mV		52.37
+	D09_LOAD_IMPULSE	corner	C0_25 - 
+	D09_Undershoot_mV		83.32
+	D09_Undershoot_pct		3.472
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_26 - 
+	D01_UGB_Hz		2.306M
+	D01_PhaseMargin_deg		83.33
+	D01_GainMargin_dB		44.04
+	D01_DC_LoopGain_dB		76.91
+	D10_PSRR_DC_dB		59.82
+	D10_PSRR_min_dB		7.53
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_26 - 
+	D01_UGB_Hz		12.73M
+	D01_PhaseMargin_deg		80.25
+	D01_GainMargin_dB		28.53
+	D01_DC_LoopGain_dB		79.33
+	D10_PSRR_DC_dB		64.75
+	D10_PSRR_min_dB		5.473
+	D03_D05_VOUT_OFFSET_NL	corner	C0_26 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		555.7u
+	IQ_noload_A		118.3u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_26 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-809.8u
+	I_supply_A		2.118m
+	D11_LOAD_REGULATION	corner	C0_26 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_26 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_26 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_26 - 
+	D07_Vout_while_EN_low_mV		77.54
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.525
+	D07_Undershoot_at_2mA_mV		38.71
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_26 - 
+	D08_Undershoot_mV		38.62
+	D08_Overshoot_mV		44.18
+	D09_LOAD_IMPULSE	corner	C0_26 - 
+	D09_Undershoot_mV		83.43
+	D09_Undershoot_pct		3.476
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_27 - 
+	D01_UGB_Hz		1.22M
+	D01_PhaseMargin_deg		74.22
+	D01_GainMargin_dB		87.78
+	D01_DC_LoopGain_dB		83.15
+	D10_PSRR_DC_dB		74.19
+	D10_PSRR_min_dB		5.159
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_27 - 
+	D01_UGB_Hz		3.57M
+	D01_PhaseMargin_deg		134.6
+	D01_GainMargin_dB		88.58
+	D01_DC_LoopGain_dB		80.38
+	D10_PSRR_DC_dB		70.28
+	D10_PSRR_min_dB		3.196
+	D03_D05_VOUT_OFFSET_NL	corner	C0_27 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		70.18u
+	IQ_noload_A		59.46u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_27 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-552.9u
+	I_supply_A		2.059m
+	D11_LOAD_REGULATION	corner	C0_27 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_27 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_27 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_27 - 
+	D07_Vout_while_EN_low_mV		41.47
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.445
+	D07_Undershoot_at_2mA_mV		57.52
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_27 - 
+	D08_Undershoot_mV		57.19
+	D08_Overshoot_mV		61.03
+	D09_LOAD_IMPULSE	corner	C0_27 - 
+	D09_Undershoot_mV		83.17
+	D09_Undershoot_pct		3.465
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_28 - 
+	D01_UGB_Hz		1.666M
+	D01_PhaseMargin_deg		77.3
+	D01_GainMargin_dB		86.45
+	D01_DC_LoopGain_dB		81.32
+	D10_PSRR_DC_dB		75.16
+	D10_PSRR_min_dB		6.189
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_28 - 
+	D01_UGB_Hz		9.291M
+	D01_PhaseMargin_deg		102.5
+	D01_GainMargin_dB		87.22
+	D01_DC_LoopGain_dB		76.71
+	D10_PSRR_DC_dB		68.99
+	D10_PSRR_min_dB		4.405
+	D03_D05_VOUT_OFFSET_NL	corner	C0_28 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		152.9u
+	IQ_noload_A		84.22u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_28 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-696.4u
+	I_supply_A		2.084m
+	D11_LOAD_REGULATION	corner	C0_28 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_28 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_28 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_28 - 
+	D07_Vout_while_EN_low_mV		52.12
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.466
+	D07_Undershoot_at_2mA_mV		48.23
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_28 - 
+	D08_Undershoot_mV		48.02
+	D08_Overshoot_mV		53.15
+	D09_LOAD_IMPULSE	corner	C0_28 - 
+	D09_Undershoot_mV		83.27
+	D09_Undershoot_pct		3.47
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_29 - 
+	D01_UGB_Hz		2.299M
+	D01_PhaseMargin_deg		80.79
+	D01_GainMargin_dB		45.24
+	D01_DC_LoopGain_dB		78.41
+	D10_PSRR_DC_dB		73.43
+	D10_PSRR_min_dB		7.203
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_29 - 
+	D01_UGB_Hz		10.68M
+	D01_PhaseMargin_deg		90.67
+	D01_GainMargin_dB		32.18
+	D01_DC_LoopGain_dB		71.13
+	D10_PSRR_DC_dB		65.13
+	D10_PSRR_min_dB		5.847
+	D03_D05_VOUT_OFFSET_NL	corner	C0_29 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		330.7u
+	IQ_noload_A		128.7u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_29 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-915u
+	I_supply_A		2.129m
+	D11_LOAD_REGULATION	corner	C0_29 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_29 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_29 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_29 - 
+	D07_Vout_while_EN_low_mV		70.56
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.48
+	D07_Undershoot_at_2mA_mV		39.62
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_29 - 
+	D08_Undershoot_mV		39.55
+	D08_Overshoot_mV		44.92
+	D09_LOAD_IMPULSE	corner	C0_29 - 
+	D09_Undershoot_mV		83.36
+	D09_Undershoot_pct		3.473
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_30 - 
+	D01_UGB_Hz		1.224M
+	D01_PhaseMargin_deg		74.34
+	D01_GainMargin_dB		88.29
+	D01_DC_LoopGain_dB		83.28
+	D10_PSRR_DC_dB		72.55
+	D10_PSRR_min_dB		5.178
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_30 - 
+	D01_UGB_Hz		4.098M
+	D01_PhaseMargin_deg		134.1
+	D01_GainMargin_dB		88.74
+	D01_DC_LoopGain_dB		84.52
+	D10_PSRR_DC_dB		87.22
+	D10_PSRR_min_dB		3.168
+	D03_D05_VOUT_OFFSET_NL	corner	C0_30 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		79.86u
+	IQ_noload_A		59.46u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_30 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-546.4u
+	I_supply_A		2.059m
+	D11_LOAD_REGULATION	corner	C0_30 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_30 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_30 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_30 - 
+	D07_Vout_while_EN_low_mV		41.76
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.445
+	D07_Undershoot_at_2mA_mV		55.91
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_30 - 
+	D08_Undershoot_mV		56.12
+	D08_Overshoot_mV		61.24
+	D09_LOAD_IMPULSE	corner	C0_30 - 
+	D09_Undershoot_mV		83.2
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_31 - 
+	D01_UGB_Hz		1.673M
+	D01_PhaseMargin_deg		77.48
+	D01_GainMargin_dB		87.03
+	D01_DC_LoopGain_dB		81.52
+	D10_PSRR_DC_dB		71.5
+	D10_PSRR_min_dB		6.213
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_31 - 
+	D01_UGB_Hz		9.717M
+	D01_PhaseMargin_deg		100.5
+	D01_GainMargin_dB		87.32
+	D01_DC_LoopGain_dB		81.51
+	D10_PSRR_DC_dB		86.7
+	D10_PSRR_min_dB		4.391
+	D03_D05_VOUT_OFFSET_NL	corner	C0_31 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		167.5u
+	IQ_noload_A		84.23u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_31 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-680.7u
+	I_supply_A		2.084m
+	D11_LOAD_REGULATION	corner	C0_31 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_31 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_31 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_31 - 
+	D07_Vout_while_EN_low_mV		52.22
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.472
+	D07_Undershoot_at_2mA_mV		48
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_31 - 
+	D08_Undershoot_mV		47.83
+	D08_Overshoot_mV		52.72
+	D09_LOAD_IMPULSE	corner	C0_31 - 
+	D09_Undershoot_mV		83.3
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_32 - 
+	D01_UGB_Hz		2.313M
+	D01_PhaseMargin_deg		81.01
+	D01_GainMargin_dB		46.03
+	D01_DC_LoopGain_dB		78.73
+	D10_PSRR_DC_dB		68.69
+	D10_PSRR_min_dB		7.233
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_32 - 
+	D01_UGB_Hz		11.24M
+	D01_PhaseMargin_deg		88.09
+	D01_GainMargin_dB		31.41
+	D01_DC_LoopGain_dB		77.62
+	D10_PSRR_DC_dB		79.71
+	D10_PSRR_min_dB		5.861
+	D03_D05_VOUT_OFFSET_NL	corner	C0_32 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		354.5u
+	IQ_noload_A		128.8u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_32 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-881.8u
+	I_supply_A		2.129m
+	D11_LOAD_REGULATION	corner	C0_32 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_32 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_32 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_32 - 
+	D07_Vout_while_EN_low_mV		70.8
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.505
+	D07_Undershoot_at_2mA_mV		39.38
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_32 - 
+	D08_Undershoot_mV		39.33
+	D08_Overshoot_mV		44.33
+	D09_LOAD_IMPULSE	corner	C0_32 - 
+	D09_Undershoot_mV		83.41
+	D09_Undershoot_pct		3.475
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_33 - 
+	D01_UGB_Hz		1.227M
+	D01_PhaseMargin_deg		74.48
+	D01_GainMargin_dB		89.12
+	D01_DC_LoopGain_dB		81.77
+	D10_PSRR_DC_dB		68.92
+	D10_PSRR_min_dB		5.201
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_33 - 
+	D01_UGB_Hz		4.394M
+	D01_PhaseMargin_deg		133.6
+	D01_GainMargin_dB		89.2
+	D01_DC_LoopGain_dB		85.88
+	D10_PSRR_DC_dB		65.53
+	D10_PSRR_min_dB		3.16
+	D03_D05_VOUT_OFFSET_NL	corner	C0_33 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		103.9u
+	IQ_noload_A		59.47u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_33 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-606.1u
+	I_supply_A		2.059m
+	D11_LOAD_REGULATION	corner	C0_33 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_33 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_33 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_33 - 
+	D07_Vout_while_EN_low_mV		41.68
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.444
+	D07_Undershoot_at_2mA_mV		55.45
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_33 - 
+	D08_Undershoot_mV		55.66
+	D08_Overshoot_mV		60.85
+	D09_LOAD_IMPULSE	corner	C0_33 - 
+	D09_Undershoot_mV		83.24
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_34 - 
+	D01_UGB_Hz		1.678M
+	D01_PhaseMargin_deg		77.66
+	D01_GainMargin_dB		87.77
+	D01_DC_LoopGain_dB		80.1
+	D10_PSRR_DC_dB		65.96
+	D10_PSRR_min_dB		6.238
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_34 - 
+	D01_UGB_Hz		9.923M
+	D01_PhaseMargin_deg		99.86
+	D01_GainMargin_dB		87.75
+	D01_DC_LoopGain_dB		83.18
+	D10_PSRR_DC_dB		64.32
+	D10_PSRR_min_dB		4.396
+	D03_D05_VOUT_OFFSET_NL	corner	C0_34 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		210.1u
+	IQ_noload_A		84.24u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_34 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-741u
+	I_supply_A		2.084m
+	D11_LOAD_REGULATION	corner	C0_34 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_34 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_34 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_34 - 
+	D07_Vout_while_EN_low_mV		52.26
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.473
+	D07_Undershoot_at_2mA_mV		47.84
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_34 - 
+	D08_Undershoot_mV		47.72
+	D08_Overshoot_mV		52.31
+	D09_LOAD_IMPULSE	corner	C0_34 - 
+	D09_Undershoot_mV		83.34
+	D09_Undershoot_pct		3.473
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_35 - 
+	D01_UGB_Hz		2.32M
+	D01_PhaseMargin_deg		81.22
+	D01_GainMargin_dB		47.64
+	D01_DC_LoopGain_dB		77.43
+	D10_PSRR_DC_dB		61.63
+	D10_PSRR_min_dB		7.259
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_35 - 
+	D01_UGB_Hz		11.46M
+	D01_PhaseMargin_deg		87.53
+	D01_GainMargin_dB		31.57
+	D01_DC_LoopGain_dB		79.6
+	D10_PSRR_DC_dB		63.59
+	D10_PSRR_min_dB		5.878
+	D03_D05_VOUT_OFFSET_NL	corner	C0_35 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		432.2u
+	IQ_noload_A		128.8u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_35 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-939.1u
+	I_supply_A		2.129m
+	D11_LOAD_REGULATION	corner	C0_35 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_35 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_35 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_35 - 
+	D07_Vout_while_EN_low_mV		70.66
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.515
+	D07_Undershoot_at_2mA_mV		39.29
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_35 - 
+	D08_Undershoot_mV		39.25
+	D08_Overshoot_mV		43.98
+	D09_LOAD_IMPULSE	corner	C0_35 - 
+	D09_Undershoot_mV		83.45
+	D09_Undershoot_pct		3.477
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_36 - 
+	D01_UGB_Hz		1.347M
+	D01_PhaseMargin_deg		76.68
+	D01_GainMargin_dB		86.19
+	D01_DC_LoopGain_dB		82.45
+	D10_PSRR_DC_dB		74.08
+	D10_PSRR_min_dB		5.446
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_36 - 
+	D01_UGB_Hz		7.687M
+	D01_PhaseMargin_deg		120
+	D01_GainMargin_dB		87.09
+	D01_DC_LoopGain_dB		80.49
+	D10_PSRR_DC_dB		71.59
+	D10_PSRR_min_dB		2.902
+	D03_D05_VOUT_OFFSET_NL	corner	C0_36 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		180u
+	IQ_noload_A		62.08u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_36 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-378.4u
+	I_supply_A		2.062m
+	D11_LOAD_REGULATION	corner	C0_36 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_36 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_36 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_36 - 
+	D07_Vout_while_EN_low_mV		54.16
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.438
+	D07_Undershoot_at_2mA_mV		48.33
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_36 - 
+	D08_Undershoot_mV		48.41
+	D08_Overshoot_mV		53.78
+	D09_LOAD_IMPULSE	corner	C0_36 - 
+	D09_Undershoot_mV		82.96
+	D09_Undershoot_pct		3.457
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_37 - 
+	D01_UGB_Hz		1.865M
+	D01_PhaseMargin_deg		80.08
+	D01_GainMargin_dB		84.31
+	D01_DC_LoopGain_dB		80.47
+	D10_PSRR_DC_dB		74.54
+	D10_PSRR_min_dB		6.507
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_37 - 
+	D01_UGB_Hz		11.64M
+	D01_PhaseMargin_deg		93.02
+	D01_GainMargin_dB		85.18
+	D01_DC_LoopGain_dB		76.99
+	D10_PSRR_DC_dB		70.4
+	D10_PSRR_min_dB		4.101
+	D03_D05_VOUT_OFFSET_NL	corner	C0_37 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		296.9u
+	IQ_noload_A		87.74u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_37 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-483.5u
+	I_supply_A		2.088m
+	D11_LOAD_REGULATION	corner	C0_37 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_37 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_37 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_37 - 
+	D07_Vout_while_EN_low_mV		65.87
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.461
+	D07_Undershoot_at_2mA_mV		41.22
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_37 - 
+	D08_Undershoot_mV		41.14
+	D08_Overshoot_mV		46.19
+	D09_LOAD_IMPULSE	corner	C0_37 - 
+	D09_Undershoot_mV		83.1
+	D09_Undershoot_pct		3.463
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_38 - 
+	D01_UGB_Hz		2.614M
+	D01_PhaseMargin_deg		83.41
+	D01_GainMargin_dB		42.96
+	D01_DC_LoopGain_dB		76.99
+	D10_PSRR_DC_dB		73.9
+	D10_PSRR_min_dB		7.551
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_38 - 
+	D01_UGB_Hz		12.91M
+	D01_PhaseMargin_deg		82.71
+	D01_GainMargin_dB		29.67
+	D01_DC_LoopGain_dB		72.13
+	D10_PSRR_DC_dB		67.67
+	D10_PSRR_min_dB		5.576
+	D03_D05_VOUT_OFFSET_NL	corner	C0_38 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		561.8u
+	IQ_noload_A		133.6u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_38 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-612.5u
+	I_supply_A		2.134m
+	D11_LOAD_REGULATION	corner	C0_38 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_38 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_38 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_38 - 
+	D07_Vout_while_EN_low_mV		85.69
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.483
+	D07_Undershoot_at_2mA_mV		33.68
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_38 - 
+	D08_Undershoot_mV		33.65
+	D08_Overshoot_mV		38.63
+	D09_LOAD_IMPULSE	corner	C0_38 - 
+	D09_Undershoot_mV		83.23
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_39 - 
+	D01_UGB_Hz		1.353M
+	D01_PhaseMargin_deg		76.84
+	D01_GainMargin_dB		86.94
+	D01_DC_LoopGain_dB		82.46
+	D10_PSRR_DC_dB		69.83
+	D10_PSRR_min_dB		5.471
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_39 - 
+	D01_UGB_Hz		8.175M
+	D01_PhaseMargin_deg		117.8
+	D01_GainMargin_dB		87.25
+	D01_DC_LoopGain_dB		84.07
+	D10_PSRR_DC_dB		85.66
+	D10_PSRR_min_dB		2.867
+	D03_D05_VOUT_OFFSET_NL	corner	C0_39 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		198.4u
+	IQ_noload_A		62.08u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_39 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-386.5u
+	I_supply_A		2.062m
+	D11_LOAD_REGULATION	corner	C0_39 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_39 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_39 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_39 - 
+	D07_Vout_while_EN_low_mV		54.48
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.438
+	D07_Undershoot_at_2mA_mV		48.27
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_39 - 
+	D08_Undershoot_mV		47.99
+	D08_Overshoot_mV		53.44
+	D09_LOAD_IMPULSE	corner	C0_39 - 
+	D09_Undershoot_mV		83
+	D09_Undershoot_pct		3.458
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_40 - 
+	D01_UGB_Hz		1.876M
+	D01_PhaseMargin_deg		80.3
+	D01_GainMargin_dB		85.05
+	D01_DC_LoopGain_dB		80.57
+	D10_PSRR_DC_dB		68.35
+	D10_PSRR_min_dB		6.537
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_40 - 
+	D01_UGB_Hz		12.06M
+	D01_PhaseMargin_deg		91.35
+	D01_GainMargin_dB		85.24
+	D01_DC_LoopGain_dB		81.1
+	D10_PSRR_DC_dB		85.14
+	D10_PSRR_min_dB		4.082
+	D03_D05_VOUT_OFFSET_NL	corner	C0_40 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		322.7u
+	IQ_noload_A		87.75u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_40 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-470.8u
+	I_supply_A		2.088m
+	D11_LOAD_REGULATION	corner	C0_40 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_40 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_40 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_40 - 
+	D07_Vout_while_EN_low_mV		65.94
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.465
+	D07_Undershoot_at_2mA_mV		40.87
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_40 - 
+	D08_Undershoot_mV		40.82
+	D08_Overshoot_mV		45.78
+	D09_LOAD_IMPULSE	corner	C0_40 - 
+	D09_Undershoot_mV		83.14
+	D09_Undershoot_pct		3.464
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_41 - 
+	D01_UGB_Hz		2.633M
+	D01_PhaseMargin_deg		83.66
+	D01_GainMargin_dB		44.04
+	D01_DC_LoopGain_dB		77.22
+	D10_PSRR_DC_dB		65.56
+	D10_PSRR_min_dB		7.584
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_41 - 
+	D01_UGB_Hz		13.43M
+	D01_PhaseMargin_deg		80.79
+	D01_GainMargin_dB		29.31
+	D01_DC_LoopGain_dB		77.18
+	D10_PSRR_DC_dB		80.26
+	D10_PSRR_min_dB		5.576
+	D03_D05_VOUT_OFFSET_NL	corner	C0_41 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		596.5u
+	IQ_noload_A		133.6u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_41 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-585.6u
+	I_supply_A		2.134m
+	D11_LOAD_REGULATION	corner	C0_41 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_41 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_41 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_41 - 
+	D07_Vout_while_EN_low_mV		85.94
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.497
+	D07_Undershoot_at_2mA_mV		33.44
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_41 - 
+	D08_Undershoot_mV		33.39
+	D08_Overshoot_mV		38.04
+	D09_LOAD_IMPULSE	corner	C0_41 - 
+	D09_Undershoot_mV		83.28
+	D09_Undershoot_pct		3.47
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_42 - 
+	D01_UGB_Hz		1.357M
+	D01_PhaseMargin_deg		76.98
+	D01_GainMargin_dB		87.52
+	D01_DC_LoopGain_dB		80.77
+	D10_PSRR_DC_dB		64.18
+	D10_PSRR_min_dB		5.493
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_42 - 
+	D01_UGB_Hz		8.481M
+	D01_PhaseMargin_deg		116.8
+	D01_GainMargin_dB		87.97
+	D01_DC_LoopGain_dB		84.94
+	D10_PSRR_DC_dB		68.48
+	D10_PSRR_min_dB		2.862
+	D03_D05_VOUT_OFFSET_NL	corner	C0_42 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		252.3u
+	IQ_noload_A		62.09u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_42 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-432.4u
+	I_supply_A		2.062m
+	D11_LOAD_REGULATION	corner	C0_42 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_42 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_42 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_42 - 
+	D07_Vout_while_EN_low_mV		54.35
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.439
+	D07_Undershoot_at_2mA_mV		48.16
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_42 - 
+	D08_Undershoot_mV		47.98
+	D08_Overshoot_mV		53.79
+	D09_LOAD_IMPULSE	corner	C0_42 - 
+	D09_Undershoot_mV		83.08
+	D09_Undershoot_pct		3.462
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_43 - 
+	D01_UGB_Hz		1.881M
+	D01_PhaseMargin_deg		80.48
+	D01_GainMargin_dB		85.45
+	D01_DC_LoopGain_dB		78.99
+	D10_PSRR_DC_dB		61.59
+	D10_PSRR_min_dB		6.56
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_43 - 
+	D01_UGB_Hz		12.34M
+	D01_PhaseMargin_deg		90.77
+	D01_GainMargin_dB		85.87
+	D01_DC_LoopGain_dB		82.29
+	D10_PSRR_DC_dB		67.39
+	D10_PSRR_min_dB		4.098
+	D03_D05_VOUT_OFFSET_NL	corner	C0_43 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		402.2u
+	IQ_noload_A		87.76u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_43 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-516.1u
+	I_supply_A		2.088m
+	D11_LOAD_REGULATION	corner	C0_43 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_43 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_43 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_43 - 
+	D07_Vout_while_EN_low_mV		66.14
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.467
+	D07_Undershoot_at_2mA_mV		40.75
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_43 - 
+	D08_Undershoot_mV		40.7
+	D08_Overshoot_mV		45.38
+	D09_LOAD_IMPULSE	corner	C0_43 - 
+	D09_Undershoot_mV		83.22
+	D09_Undershoot_pct		3.467
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_44 - 
+	D01_UGB_Hz		2.64M
+	D01_PhaseMargin_deg		83.86
+	D01_GainMargin_dB		43.85
+	D01_DC_LoopGain_dB		75.85
+	D10_PSRR_DC_dB		57.89
+	D10_PSRR_min_dB		7.606
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_44 - 
+	D01_UGB_Hz		13.73M
+	D01_PhaseMargin_deg		80.29
+	D01_GainMargin_dB		29.59
+	D01_DC_LoopGain_dB		78.68
+	D10_PSRR_DC_dB		67.01
+	D10_PSRR_min_dB		5.606
+	D03_D05_VOUT_OFFSET_NL	corner	C0_44 - 
+	D03_Vout_V		2.402
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		725.5u
+	IQ_noload_A		133.6u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_44 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-623.3u
+	I_supply_A		2.134m
+	D11_LOAD_REGULATION	corner	C0_44 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_44 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_44 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_44 - 
+	D07_Vout_while_EN_low_mV		86.43
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.503
+	D07_Undershoot_at_2mA_mV		33.32
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_44 - 
+	D08_Undershoot_mV		33.28
+	D08_Overshoot_mV		37.76
+	D09_LOAD_IMPULSE	corner	C0_44 - 
+	D09_Undershoot_mV		83.34
+	D09_Undershoot_pct		3.473
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_45 - 
+	D01_UGB_Hz		1.286M
+	D01_PhaseMargin_deg		75.49
+	D01_GainMargin_dB		87
+	D01_DC_LoopGain_dB		82.86
+	D10_PSRR_DC_dB		74.23
+	D10_PSRR_min_dB		5.312
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_45 - 
+	D01_UGB_Hz		5.922M
+	D01_PhaseMargin_deg		128
+	D01_GainMargin_dB		87.86
+	D01_DC_LoopGain_dB		80.48
+	D10_PSRR_DC_dB		70.98
+	D10_PSRR_min_dB		3.058
+	D03_D05_VOUT_OFFSET_NL	corner	C0_45 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		124.1u
+	IQ_noload_A		60.88u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_45 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-471u
+	I_supply_A		2.061m
+	D11_LOAD_REGULATION	corner	C0_45 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_45 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_45 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_45 - 
+	D07_Vout_while_EN_low_mV		47.58
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.442
+	D07_Undershoot_at_2mA_mV		52.07
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_45 - 
+	D08_Undershoot_mV		52.18
+	D08_Overshoot_mV		57.36
+	D09_LOAD_IMPULSE	corner	C0_45 - 
+	D09_Undershoot_mV		83.07
+	D09_Undershoot_pct		3.461
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_46 - 
+	D01_UGB_Hz		1.767M
+	D01_PhaseMargin_deg		78.74
+	D01_GainMargin_dB		85.43
+	D01_DC_LoopGain_dB		80.96
+	D10_PSRR_DC_dB		74.96
+	D10_PSRR_min_dB		6.354
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_46 - 
+	D01_UGB_Hz		10.52M
+	D01_PhaseMargin_deg		97.34
+	D01_GainMargin_dB		86.27
+	D01_DC_LoopGain_dB		76.92
+	D10_PSRR_DC_dB		69.74
+	D10_PSRR_min_dB		4.291
+	D03_D05_VOUT_OFFSET_NL	corner	C0_46 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		222.8u
+	IQ_noload_A		86.13u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_46 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-588.4u
+	I_supply_A		2.086m
+	D11_LOAD_REGULATION	corner	C0_46 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_46 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_46 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_46 - 
+	D07_Vout_while_EN_low_mV		58.75
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.464
+	D07_Undershoot_at_2mA_mV		44.51
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_46 - 
+	D08_Undershoot_mV		44.36
+	D08_Overshoot_mV		49.52
+	D09_LOAD_IMPULSE	corner	C0_46 - 
+	D09_Undershoot_mV		83.19
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_47 - 
+	D01_UGB_Hz		2.455M
+	D01_PhaseMargin_deg		82.16
+	D01_GainMargin_dB		42.96
+	D01_DC_LoopGain_dB		77.85
+	D10_PSRR_DC_dB		74.31
+	D10_PSRR_min_dB		7.383
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_47 - 
+	D01_UGB_Hz		11.82M
+	D01_PhaseMargin_deg		86.43
+	D01_GainMargin_dB		30.91
+	D01_DC_LoopGain_dB		71.78
+	D10_PSRR_DC_dB		66.63
+	D10_PSRR_min_dB		5.737
+	D03_D05_VOUT_OFFSET_NL	corner	C0_47 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		436.5u
+	IQ_noload_A		131.3u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_47 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-762.1u
+	I_supply_A		2.131m
+	D11_LOAD_REGULATION	corner	C0_47 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_47 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_47 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_47 - 
+	D07_Vout_while_EN_low_mV		77.44
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.486
+	D07_Undershoot_at_2mA_mV		36.48
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_47 - 
+	D08_Undershoot_mV		36.42
+	D08_Overshoot_mV		41.61
+	D09_LOAD_IMPULSE	corner	C0_47 - 
+	D09_Undershoot_mV		83.3
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_48 - 
+	D01_UGB_Hz		1.291M
+	D01_PhaseMargin_deg		75.63
+	D01_GainMargin_dB		87.64
+	D01_DC_LoopGain_dB		82.92
+	D10_PSRR_DC_dB		71.19
+	D10_PSRR_min_dB		5.332
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_48 - 
+	D01_UGB_Hz		6.546M
+	D01_PhaseMargin_deg		125.1
+	D01_GainMargin_dB		88
+	D01_DC_LoopGain_dB		84.33
+	D10_PSRR_DC_dB		87.12
+	D10_PSRR_min_dB		3.046
+	D03_D05_VOUT_OFFSET_NL	corner	C0_48 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		137.8u
+	IQ_noload_A		60.89u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_48 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-465.5u
+	I_supply_A		2.061m
+	D11_LOAD_REGULATION	corner	C0_48 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_48 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_48 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_48 - 
+	D07_Vout_while_EN_low_mV		47.78
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.442
+	D07_Undershoot_at_2mA_mV		51.45
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_48 - 
+	D08_Undershoot_mV		51.62
+	D08_Overshoot_mV		57.02
+	D09_LOAD_IMPULSE	corner	C0_48 - 
+	D09_Undershoot_mV		83.1
+	D09_Undershoot_pct		3.462
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_49 - 
+	D01_UGB_Hz		1.776M
+	D01_PhaseMargin_deg		78.94
+	D01_GainMargin_dB		86.13
+	D01_DC_LoopGain_dB		81.12
+	D10_PSRR_DC_dB		69.89
+	D10_PSRR_min_dB		6.38
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_49 - 
+	D01_UGB_Hz		10.93M
+	D01_PhaseMargin_deg		95.52
+	D01_GainMargin_dB		86.33
+	D01_DC_LoopGain_dB		81.35
+	D10_PSRR_DC_dB		86.66
+	D10_PSRR_min_dB		4.27
+	D03_D05_VOUT_OFFSET_NL	corner	C0_49 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		242.5u
+	IQ_noload_A		86.13u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_49 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-574.7u
+	I_supply_A		2.086m
+	D11_LOAD_REGULATION	corner	C0_49 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_49 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_49 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_49 - 
+	D07_Vout_while_EN_low_mV		58.7
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.467
+	D07_Undershoot_at_2mA_mV		44.19
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_49 - 
+	D08_Undershoot_mV		44.09
+	D08_Overshoot_mV		49.06
+	D09_LOAD_IMPULSE	corner	C0_49 - 
+	D09_Undershoot_mV		83.22
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_50 - 
+	D01_UGB_Hz		2.472M
+	D01_PhaseMargin_deg		82.4
+	D01_GainMargin_dB		45.35
+	D01_DC_LoopGain_dB		78.12
+	D10_PSRR_DC_dB		67.06
+	D10_PSRR_min_dB		7.414
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_50 - 
+	D01_UGB_Hz		12.35M
+	D01_PhaseMargin_deg		84.25
+	D01_GainMargin_dB		30.76
+	D01_DC_LoopGain_dB		77.46
+	D10_PSRR_DC_dB		80.23
+	D10_PSRR_min_dB		5.757
+	D03_D05_VOUT_OFFSET_NL	corner	C0_50 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		467.4u
+	IQ_noload_A		131.3u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_50 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-732.7u
+	I_supply_A		2.131m
+	D11_LOAD_REGULATION	corner	C0_50 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_50 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_50 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_50 - 
+	D07_Vout_while_EN_low_mV		77.89
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.502
+	D07_Undershoot_at_2mA_mV		36.2
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_50 - 
+	D08_Undershoot_mV		36.16
+	D08_Overshoot_mV		40.97
+	D09_LOAD_IMPULSE	corner	C0_50 - 
+	D09_Undershoot_mV		83.34
+	D09_Undershoot_pct		3.473
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_51 - 
+	D01_UGB_Hz		1.294M
+	D01_PhaseMargin_deg		75.77
+	D01_GainMargin_dB		88.36
+	D01_DC_LoopGain_dB		81.31
+	D10_PSRR_DC_dB		66.32
+	D10_PSRR_min_dB		5.354
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_51 - 
+	D01_UGB_Hz		6.858M
+	D01_PhaseMargin_deg		124
+	D01_GainMargin_dB		88.63
+	D01_DC_LoopGain_dB		85.45
+	D10_PSRR_DC_dB		66.74
+	D10_PSRR_min_dB		3.053
+	D03_D05_VOUT_OFFSET_NL	corner	C0_51 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		176.1u
+	IQ_noload_A		60.89u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_51 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-519u
+	I_supply_A		2.061m
+	D11_LOAD_REGULATION	corner	C0_51 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_51 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_51 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_51 - 
+	D07_Vout_while_EN_low_mV		47.28
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.44
+	D07_Undershoot_at_2mA_mV		51.5
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_51 - 
+	D08_Undershoot_mV		51.17
+	D08_Overshoot_mV		57.26
+	D09_LOAD_IMPULSE	corner	C0_51 - 
+	D09_Undershoot_mV		83.16
+	D09_Undershoot_pct		3.465
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_52 - 
+	D01_UGB_Hz		1.781M
+	D01_PhaseMargin_deg		79.12
+	D01_GainMargin_dB		86.72
+	D01_DC_LoopGain_dB		79.61
+	D10_PSRR_DC_dB		63.59
+	D10_PSRR_min_dB		6.403
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_52 - 
+	D01_UGB_Hz		11.18M
+	D01_PhaseMargin_deg		94.93
+	D01_GainMargin_dB		86.91
+	D01_DC_LoopGain_dB		82.78
+	D10_PSRR_DC_dB		65.57
+	D10_PSRR_min_dB		4.262
+	D03_D05_VOUT_OFFSET_NL	corner	C0_52 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		302.8u
+	IQ_noload_A		86.14u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_52 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-628.5u
+	I_supply_A		2.086m
+	D11_LOAD_REGULATION	corner	C0_52 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_52 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_52 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_52 - 
+	D07_Vout_while_EN_low_mV		58.41
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.471
+	D07_Undershoot_at_2mA_mV		44.02
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_52 - 
+	D08_Undershoot_mV		43.96
+	D08_Overshoot_mV		48.63
+	D09_LOAD_IMPULSE	corner	C0_52 - 
+	D09_Undershoot_mV		83.28
+	D09_Undershoot_pct		3.47
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_53 - 
+	D01_UGB_Hz		2.479M
+	D01_PhaseMargin_deg		82.61
+	D01_GainMargin_dB		45.79
+	D01_DC_LoopGain_dB		76.76
+	D10_PSRR_DC_dB		59.62
+	D10_PSRR_min_dB		7.437
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_53 - 
+	D01_UGB_Hz		12.61M
+	D01_PhaseMargin_deg		83.73
+	D01_GainMargin_dB		30.8
+	D01_DC_LoopGain_dB		79.2
+	D10_PSRR_DC_dB		64.97
+	D10_PSRR_min_dB		5.762
+	D03_D05_VOUT_OFFSET_NL	corner	C0_53 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		569.3u
+	IQ_noload_A		131.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_53 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-783.1u
+	I_supply_A		2.131m
+	D11_LOAD_REGULATION	corner	C0_53 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_53 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_53 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_53 - 
+	D07_Vout_while_EN_low_mV		77.76
+	D07_Vout_settled_V		2.402
+	D07_Startup_peak_V		2.511
+	D07_Undershoot_at_2mA_mV		36.16
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_53 - 
+	D08_Undershoot_mV		36.06
+	D08_Overshoot_mV		40.66
+	D09_LOAD_IMPULSE	corner	C0_53 - 
+	D09_Undershoot_mV		83.4
+	D09_Undershoot_pct		3.475
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_54 - 
+	D01_UGB_Hz		1.346M
+	D01_PhaseMargin_deg		73.59
+	D01_GainMargin_dB		87.95
+	D01_DC_LoopGain_dB		83.05
+	D10_PSRR_DC_dB		74.21
+	D10_PSRR_min_dB		5.085
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_54 - 
+	D01_UGB_Hz		3.441M
+	D01_PhaseMargin_deg		132.2
+	D01_GainMargin_dB		88.71
+	D01_DC_LoopGain_dB		80.35
+	D10_PSRR_DC_dB		70.35
+	D10_PSRR_min_dB		3.494
+	D03_D05_VOUT_OFFSET_NL	corner	C0_54 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		72.84u
+	IQ_noload_A		67.06u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_54 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-539.4u
+	I_supply_A		2.067m
+	D11_LOAD_REGULATION	corner	C0_54 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_54 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_54 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_54 - 
+	D07_Vout_while_EN_low_mV		41.58
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.442
+	D07_Undershoot_at_2mA_mV		51.8
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_54 - 
+	D08_Undershoot_mV		52.02
+	D08_Overshoot_mV		56.62
+	D09_LOAD_IMPULSE	corner	C0_54 - 
+	D09_Undershoot_mV		83.13
+	D09_Undershoot_pct		3.464
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_55 - 
+	D01_UGB_Hz		1.826M
+	D01_PhaseMargin_deg		76.47
+	D01_GainMargin_dB		86.68
+	D01_DC_LoopGain_dB		81.16
+	D10_PSRR_DC_dB		75.23
+	D10_PSRR_min_dB		6.093
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_55 - 
+	D01_UGB_Hz		8.902M
+	D01_PhaseMargin_deg		106.5
+	D01_GainMargin_dB		87.41
+	D01_DC_LoopGain_dB		76.65
+	D10_PSRR_DC_dB		69.07
+	D10_PSRR_min_dB		4.714
+	D03_D05_VOUT_OFFSET_NL	corner	C0_55 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		158.6u
+	IQ_noload_A		95.12u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_55 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-677.4u
+	I_supply_A		2.095m
+	D11_LOAD_REGULATION	corner	C0_55 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_55 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_55 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_55 - 
+	D07_Vout_while_EN_low_mV		52.2
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.456
+	D07_Undershoot_at_2mA_mV		44.69
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_55 - 
+	D08_Undershoot_mV		44.55
+	D08_Overshoot_mV		48.72
+	D09_LOAD_IMPULSE	corner	C0_55 - 
+	D09_Undershoot_mV		83.23
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_56 - 
+	D01_UGB_Hz		2.495M
+	D01_PhaseMargin_deg		79.83
+	D01_GainMargin_dB		85.07
+	D01_DC_LoopGain_dB		78.2
+	D10_PSRR_DC_dB		71.79
+	D10_PSRR_min_dB		7.074
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_56 - 
+	D01_UGB_Hz		10.35M
+	D01_PhaseMargin_deg		94.59
+	D01_GainMargin_dB		85.77
+	D01_DC_LoopGain_dB		71.01
+	D10_PSRR_DC_dB		64.48
+	D10_PSRR_min_dB		6.121
+	D03_D05_VOUT_OFFSET_NL	corner	C0_56 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		343.5u
+	IQ_noload_A		145.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_56 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-885.4u
+	I_supply_A		2.145m
+	D11_LOAD_REGULATION	corner	C0_56 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_56 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_56 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_56 - 
+	D07_Vout_while_EN_low_mV		70.47
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.461
+	D07_Undershoot_at_2mA_mV		36.61
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_56 - 
+	D08_Undershoot_mV		36.58
+	D08_Overshoot_mV		40.77
+	D09_LOAD_IMPULSE	corner	C0_56 - 
+	D09_Undershoot_mV		83.32
+	D09_Undershoot_pct		3.472
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_57 - 
+	D01_UGB_Hz		1.351M
+	D01_PhaseMargin_deg		73.71
+	D01_GainMargin_dB		88.43
+	D01_DC_LoopGain_dB		83.18
+	D10_PSRR_DC_dB		72.51
+	D10_PSRR_min_dB		5.103
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_57 - 
+	D01_UGB_Hz		3.737M
+	D01_PhaseMargin_deg		132.5
+	D01_GainMargin_dB		88.87
+	D01_DC_LoopGain_dB		84.47
+	D10_PSRR_DC_dB		87.66
+	D10_PSRR_min_dB		3.476
+	D03_D05_VOUT_OFFSET_NL	corner	C0_57 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		82.76u
+	IQ_noload_A		67.06u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_57 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-531.1u
+	I_supply_A		2.067m
+	D11_LOAD_REGULATION	corner	C0_57 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_57 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_57 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_57 - 
+	D07_Vout_while_EN_low_mV		42.01
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.441
+	D07_Undershoot_at_2mA_mV		51.44
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_57 - 
+	D08_Undershoot_mV		51.42
+	D08_Overshoot_mV		56.22
+	D09_LOAD_IMPULSE	corner	C0_57 - 
+	D09_Undershoot_mV		83.15
+	D09_Undershoot_pct		3.465
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_58 - 
+	D01_UGB_Hz		1.835M
+	D01_PhaseMargin_deg		76.65
+	D01_GainMargin_dB		87.26
+	D01_DC_LoopGain_dB		81.38
+	D10_PSRR_DC_dB		71.41
+	D10_PSRR_min_dB		6.116
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_58 - 
+	D01_UGB_Hz		9.354M
+	D01_PhaseMargin_deg		104.5
+	D01_GainMargin_dB		87.52
+	D01_DC_LoopGain_dB		81.43
+	D10_PSRR_DC_dB		87.07
+	D10_PSRR_min_dB		4.71
+	D03_D05_VOUT_OFFSET_NL	corner	C0_58 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		173.8u
+	IQ_noload_A		95.13u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_58 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-661.9u
+	I_supply_A		2.095m
+	D11_LOAD_REGULATION	corner	C0_58 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_58 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_58 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_58 - 
+	D07_Vout_while_EN_low_mV		52.4
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.462
+	D07_Undershoot_at_2mA_mV		44.41
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_58 - 
+	D08_Undershoot_mV		44.3
+	D08_Overshoot_mV		48.32
+	D09_LOAD_IMPULSE	corner	C0_58 - 
+	D09_Undershoot_mV		83.26
+	D09_Undershoot_pct		3.469
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_59 - 
+	D01_UGB_Hz		2.51M
+	D01_PhaseMargin_deg		80.06
+	D01_GainMargin_dB		85.73
+	D01_DC_LoopGain_dB		78.54
+	D10_PSRR_DC_dB		68.55
+	D10_PSRR_min_dB		7.103
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_59 - 
+	D01_UGB_Hz		10.94M
+	D01_PhaseMargin_deg		92.04
+	D01_GainMargin_dB		85.79
+	D01_DC_LoopGain_dB		77.49
+	D10_PSRR_DC_dB		79.65
+	D10_PSRR_min_dB		6.147
+	D03_D05_VOUT_OFFSET_NL	corner	C0_59 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		367.9u
+	IQ_noload_A		145.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_59 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-852.2u
+	I_supply_A		2.145m
+	D11_LOAD_REGULATION	corner	C0_59 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_59 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_59 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_59 - 
+	D07_Vout_while_EN_low_mV		70.81
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.481
+	D07_Undershoot_at_2mA_mV		36.33
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_59 - 
+	D08_Undershoot_mV		36.3
+	D08_Overshoot_mV		40.19
+	D09_LOAD_IMPULSE	corner	C0_59 - 
+	D09_Undershoot_mV		83.37
+	D09_Undershoot_pct		3.474
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_60 - 
+	D01_UGB_Hz		1.354M
+	D01_PhaseMargin_deg		73.85
+	D01_GainMargin_dB		89.3
+	D01_DC_LoopGain_dB		81.65
+	D10_PSRR_DC_dB		68.75
+	D10_PSRR_min_dB		5.127
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_60 - 
+	D01_UGB_Hz		3.88M
+	D01_PhaseMargin_deg		132.8
+	D01_GainMargin_dB		89.34
+	D01_DC_LoopGain_dB		85.79
+	D10_PSRR_DC_dB		65.54
+	D10_PSRR_min_dB		3.475
+	D03_D05_VOUT_OFFSET_NL	corner	C0_60 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		107.8u
+	IQ_noload_A		67.07u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_60 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-592.6u
+	I_supply_A		2.067m
+	D11_LOAD_REGULATION	corner	C0_60 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_60 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_60 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_60 - 
+	D07_Vout_while_EN_low_mV		42
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.441
+	D07_Undershoot_at_2mA_mV		51.44
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_60 - 
+	D08_Undershoot_mV		51.14
+	D08_Overshoot_mV		55.97
+	D09_LOAD_IMPULSE	corner	C0_60 - 
+	D09_Undershoot_mV		83.19
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_61 - 
+	D01_UGB_Hz		1.841M
+	D01_PhaseMargin_deg		76.86
+	D01_GainMargin_dB		88.03
+	D01_DC_LoopGain_dB		79.94
+	D10_PSRR_DC_dB		65.71
+	D10_PSRR_min_dB		6.142
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_61 - 
+	D01_UGB_Hz		9.565M
+	D01_PhaseMargin_deg		103.9
+	D01_GainMargin_dB		87.97
+	D01_DC_LoopGain_dB		83.06
+	D10_PSRR_DC_dB		64.37
+	D10_PSRR_min_dB		4.721
+	D03_D05_VOUT_OFFSET_NL	corner	C0_61 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		217.9u
+	IQ_noload_A		95.14u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_61 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-721.7u
+	I_supply_A		2.095m
+	D11_LOAD_REGULATION	corner	C0_61 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_61 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_61 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_61 - 
+	D07_Vout_while_EN_low_mV		52.51
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.464
+	D07_Undershoot_at_2mA_mV		44.17
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_61 - 
+	D08_Undershoot_mV		44.15
+	D08_Overshoot_mV		47.96
+	D09_LOAD_IMPULSE	corner	C0_61 - 
+	D09_Undershoot_mV		83.3
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_62 - 
+	D01_UGB_Hz		2.518M
+	D01_PhaseMargin_deg		80.27
+	D01_GainMargin_dB		86.31
+	D01_DC_LoopGain_dB		77.23
+	D10_PSRR_DC_dB		61.34
+	D10_PSRR_min_dB		7.13
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_62 - 
+	D01_UGB_Hz		11.17M
+	D01_PhaseMargin_deg		91.5
+	D01_GainMargin_dB		86.2
+	D01_DC_LoopGain_dB		79.44
+	D10_PSRR_DC_dB		63.77
+	D10_PSRR_min_dB		6.167
+	D03_D05_VOUT_OFFSET_NL	corner	C0_62 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		448.7u
+	IQ_noload_A		145.4u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_62 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-908u
+	I_supply_A		2.145m
+	D11_LOAD_REGULATION	corner	C0_62 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_62 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_62 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_62 - 
+	D07_Vout_while_EN_low_mV		70.77
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.494
+	D07_Undershoot_at_2mA_mV		36.18
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_62 - 
+	D08_Undershoot_mV		36.17
+	D08_Overshoot_mV		39.29
+	D09_LOAD_IMPULSE	corner	C0_62 - 
+	D09_Undershoot_mV		83.4
+	D09_Undershoot_pct		3.475
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_63 - 
+	D01_UGB_Hz		1.484M
+	D01_PhaseMargin_deg		76.02
+	D01_GainMargin_dB		86.41
+	D01_DC_LoopGain_dB		82.36
+	D10_PSRR_DC_dB		74.13
+	D10_PSRR_min_dB		5.369
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_63 - 
+	D01_UGB_Hz		6.964M
+	D01_PhaseMargin_deg		124.7
+	D01_GainMargin_dB		87.26
+	D01_DC_LoopGain_dB		80.46
+	D10_PSRR_DC_dB		71.7
+	D10_PSRR_min_dB		3.219
+	D03_D05_VOUT_OFFSET_NL	corner	C0_63 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		182.8u
+	IQ_noload_A		69.93u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_63 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-309.1u
+	I_supply_A		2.07m
+	D11_LOAD_REGULATION	corner	C0_63 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_63 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_63 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_63 - 
+	D07_Vout_while_EN_low_mV		54.4
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.436
+	D07_Undershoot_at_2mA_mV		45.01
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_63 - 
+	D08_Undershoot_mV		44.75
+	D08_Overshoot_mV		49.42
+	D09_LOAD_IMPULSE	corner	C0_63 - 
+	D09_Undershoot_mV		82.92
+	D09_Undershoot_pct		3.455
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_64 - 
+	D01_UGB_Hz		2.041M
+	D01_PhaseMargin_deg		79.25
+	D01_GainMargin_dB		84.64
+	D01_DC_LoopGain_dB		80.33
+	D10_PSRR_DC_dB		74.61
+	D10_PSRR_min_dB		6.408
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_64 - 
+	D01_UGB_Hz		11.38M
+	D01_PhaseMargin_deg		97.16
+	D01_GainMargin_dB		85.47
+	D01_DC_LoopGain_dB		76.93
+	D10_PSRR_DC_dB		70.51
+	D10_PSRR_min_dB		4.441
+	D03_D05_VOUT_OFFSET_NL	corner	C0_64 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		303.4u
+	IQ_noload_A		98.97u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_64 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-464.9u
+	I_supply_A		2.099m
+	D11_LOAD_REGULATION	corner	C0_64 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_64 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_64 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_64 - 
+	D07_Vout_while_EN_low_mV		65.97
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.452
+	D07_Undershoot_at_2mA_mV		38.07
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_64 - 
+	D08_Undershoot_mV		38
+	D08_Overshoot_mV		42.14
+	D09_LOAD_IMPULSE	corner	C0_64 - 
+	D09_Undershoot_mV		83.05
+	D09_Undershoot_pct		3.461
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_65 - 
+	D01_UGB_Hz		2.83M
+	D01_PhaseMargin_deg		82.53
+	D01_GainMargin_dB		45.42
+	D01_DC_LoopGain_dB		76.8
+	D10_PSRR_DC_dB		73.92
+	D10_PSRR_min_dB		7.421
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_65 - 
+	D01_UGB_Hz		12.69M
+	D01_PhaseMargin_deg		86.8
+	D01_GainMargin_dB		32.79
+	D01_DC_LoopGain_dB		72.02
+	D10_PSRR_DC_dB		67.71
+	D10_PSRR_min_dB		5.892
+	D03_D05_VOUT_OFFSET_NL	corner	C0_65 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		571.3u
+	IQ_noload_A		150.7u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_65 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-582.8u
+	I_supply_A		2.151m
+	D11_LOAD_REGULATION	corner	C0_65 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_65 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_65 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_65 - 
+	D07_Vout_while_EN_low_mV		85.58
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.464
+	D07_Undershoot_at_2mA_mV		30.98
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_65 - 
+	D08_Undershoot_mV		30.54
+	D08_Overshoot_mV		34.82
+	D09_LOAD_IMPULSE	corner	C0_65 - 
+	D09_Undershoot_mV		83.18
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_66 - 
+	D01_UGB_Hz		1.491M
+	D01_PhaseMargin_deg		76.18
+	D01_GainMargin_dB		87.16
+	D01_DC_LoopGain_dB		82.36
+	D10_PSRR_DC_dB		69.77
+	D10_PSRR_min_dB		5.394
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_66 - 
+	D01_UGB_Hz		7.497M
+	D01_PhaseMargin_deg		122.5
+	D01_GainMargin_dB		87.44
+	D01_DC_LoopGain_dB		84.02
+	D10_PSRR_DC_dB		85.85
+	D10_PSRR_min_dB		3.197
+	D03_D05_VOUT_OFFSET_NL	corner	C0_66 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		201.5u
+	IQ_noload_A		69.94u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_66 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-373.5u
+	I_supply_A		2.07m
+	D11_LOAD_REGULATION	corner	C0_66 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_66 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_66 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_66 - 
+	D07_Vout_while_EN_low_mV		54.83
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.436
+	D07_Undershoot_at_2mA_mV		44.79
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_66 - 
+	D08_Undershoot_mV		44.63
+	D08_Overshoot_mV		49.12
+	D09_LOAD_IMPULSE	corner	C0_66 - 
+	D09_Undershoot_mV		82.95
+	D09_Undershoot_pct		3.456
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_67 - 
+	D01_UGB_Hz		2.053M
+	D01_PhaseMargin_deg		79.47
+	D01_GainMargin_dB		85.4
+	D01_DC_LoopGain_dB		80.43
+	D10_PSRR_DC_dB		68.24
+	D10_PSRR_min_dB		6.437
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_67 - 
+	D01_UGB_Hz		11.82M
+	D01_PhaseMargin_deg		95.48
+	D01_GainMargin_dB		85.56
+	D01_DC_LoopGain_dB		81.02
+	D10_PSRR_DC_dB		85.2
+	D10_PSRR_min_dB		4.436
+	D03_D05_VOUT_OFFSET_NL	corner	C0_67 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		329.7u
+	IQ_noload_A		98.98u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_67 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-449.3u
+	I_supply_A		2.099m
+	D11_LOAD_REGULATION	corner	C0_67 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_67 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_67 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_67 - 
+	D07_Vout_while_EN_low_mV		66.17
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.456
+	D07_Undershoot_at_2mA_mV		37.71
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_67 - 
+	D08_Undershoot_mV		37.69
+	D08_Overshoot_mV		41.78
+	D09_LOAD_IMPULSE	corner	C0_67 - 
+	D09_Undershoot_mV		83.1
+	D09_Undershoot_pct		3.462
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_68 - 
+	D01_UGB_Hz		2.85M
+	D01_PhaseMargin_deg		82.78
+	D01_GainMargin_dB		46.16
+	D01_DC_LoopGain_dB		77.04
+	D10_PSRR_DC_dB		65.4
+	D10_PSRR_min_dB		7.454
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_68 - 
+	D01_UGB_Hz		13.23M
+	D01_PhaseMargin_deg		84.89
+	D01_GainMargin_dB		32.11
+	D01_DC_LoopGain_dB		77.06
+	D10_PSRR_DC_dB		79.94
+	D10_PSRR_min_dB		5.906
+	D03_D05_VOUT_OFFSET_NL	corner	C0_68 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		612u
+	IQ_noload_A		150.7u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_68 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-555.6u
+	I_supply_A		2.151m
+	D11_LOAD_REGULATION	corner	C0_68 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_68 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_68 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_68 - 
+	D07_Vout_while_EN_low_mV		85.97
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.476
+	D07_Undershoot_at_2mA_mV		30.63
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_68 - 
+	D08_Undershoot_mV		30.61
+	D08_Overshoot_mV		34.49
+	D09_LOAD_IMPULSE	corner	C0_68 - 
+	D09_Undershoot_mV		83.23
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_69 - 
+	D01_UGB_Hz		1.494M
+	D01_PhaseMargin_deg		76.32
+	D01_GainMargin_dB		87.75
+	D01_DC_LoopGain_dB		80.65
+	D10_PSRR_DC_dB		64.03
+	D10_PSRR_min_dB		5.416
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_69 - 
+	D01_UGB_Hz		7.829M
+	D01_PhaseMargin_deg		121.5
+	D01_GainMargin_dB		88.19
+	D01_DC_LoopGain_dB		84.85
+	D10_PSRR_DC_dB		68.61
+	D10_PSRR_min_dB		3.205
+	D03_D05_VOUT_OFFSET_NL	corner	C0_69 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		256.9u
+	IQ_noload_A		69.95u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_69 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-418.7u
+	I_supply_A		2.07m
+	D11_LOAD_REGULATION	corner	C0_69 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_69 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_69 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_69 - 
+	D07_Vout_while_EN_low_mV		54.76
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.436
+	D07_Undershoot_at_2mA_mV		44.64
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_69 - 
+	D08_Undershoot_mV		44.58
+	D08_Overshoot_mV		49.03
+	D09_LOAD_IMPULSE	corner	C0_69 - 
+	D09_Undershoot_mV		83.03
+	D09_Undershoot_pct		3.46
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_70 - 
+	D01_UGB_Hz		2.058M
+	D01_PhaseMargin_deg		79.66
+	D01_GainMargin_dB		85.83
+	D01_DC_LoopGain_dB		78.84
+	D10_PSRR_DC_dB		61.39
+	D10_PSRR_min_dB		6.46
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_70 - 
+	D01_UGB_Hz		12.1M
+	D01_PhaseMargin_deg		94.93
+	D01_GainMargin_dB		86.22
+	D01_DC_LoopGain_dB		82.17
+	D10_PSRR_DC_dB		67.6
+	D10_PSRR_min_dB		4.461
+	D03_D05_VOUT_OFFSET_NL	corner	C0_70 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		411.7u
+	IQ_noload_A		98.99u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_70 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-496.3u
+	I_supply_A		2.099m
+	D11_LOAD_REGULATION	corner	C0_70 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_70 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_70 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_70 - 
+	D07_Vout_while_EN_low_mV		66.48
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.457
+	D07_Undershoot_at_2mA_mV		37.51
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_70 - 
+	D08_Undershoot_mV		37.51
+	D08_Overshoot_mV		39.67
+	D09_LOAD_IMPULSE	corner	C0_70 - 
+	D09_Undershoot_mV		83.17
+	D09_Undershoot_pct		3.465
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_71 - 
+	D01_UGB_Hz		2.859M
+	D01_PhaseMargin_deg		82.99
+	D01_GainMargin_dB		47.28
+	D01_DC_LoopGain_dB		75.66
+	D10_PSRR_DC_dB		57.64
+	D10_PSRR_min_dB		7.477
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_71 - 
+	D01_UGB_Hz		13.53M
+	D01_PhaseMargin_deg		84.41
+	D01_GainMargin_dB		32.18
+	D01_DC_LoopGain_dB		78.51
+	D10_PSRR_DC_dB		67.47
+	D10_PSRR_min_dB		5.941
+	D03_D05_VOUT_OFFSET_NL	corner	C0_71 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		745u
+	IQ_noload_A		150.7u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_71 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-593.3u
+	I_supply_A		2.151m
+	D11_LOAD_REGULATION	corner	C0_71 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_71 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_71 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_71 - 
+	D07_Vout_while_EN_low_mV		86.56
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.483
+	D07_Undershoot_at_2mA_mV		30.49
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_71 - 
+	D08_Undershoot_mV		30.48
+	D08_Overshoot_mV		34.87
+	D09_LOAD_IMPULSE	corner	C0_71 - 
+	D09_Undershoot_mV		83.29
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_72 - 
+	D01_UGB_Hz		1.418M
+	D01_PhaseMargin_deg		74.84
+	D01_GainMargin_dB		87.19
+	D01_DC_LoopGain_dB		82.76
+	D10_PSRR_DC_dB		74.27
+	D10_PSRR_min_dB		5.246
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_72 - 
+	D01_UGB_Hz		4.914M
+	D01_PhaseMargin_deg		131.6
+	D01_GainMargin_dB		88.01
+	D01_DC_LoopGain_dB		80.45
+	D10_PSRR_DC_dB		71.07
+	D10_PSRR_min_dB		3.384
+	D03_D05_VOUT_OFFSET_NL	corner	C0_72 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		126.8u
+	IQ_noload_A		68.62u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_72 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-457.7u
+	I_supply_A		2.069m
+	D11_LOAD_REGULATION	corner	C0_72 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_72 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_72 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_72 - 
+	D07_Vout_while_EN_low_mV		47.92
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.44
+	D07_Undershoot_at_2mA_mV		47.93
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_72 - 
+	D08_Undershoot_mV		47.82
+	D08_Overshoot_mV		52.74
+	D09_LOAD_IMPULSE	corner	C0_72 - 
+	D09_Undershoot_mV		83.03
+	D09_Undershoot_pct		3.459
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_73 - 
+	D01_UGB_Hz		1.935M
+	D01_PhaseMargin_deg		77.91
+	D01_GainMargin_dB		85.71
+	D01_DC_LoopGain_dB		80.82
+	D10_PSRR_DC_dB		75.03
+	D10_PSRR_min_dB		6.266
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_73 - 
+	D01_UGB_Hz		10.2M
+	D01_PhaseMargin_deg		101.4
+	D01_GainMargin_dB		86.5
+	D01_DC_LoopGain_dB		76.86
+	D10_PSRR_DC_dB		69.84
+	D10_PSRR_min_dB		4.616
+	D03_D05_VOUT_OFFSET_NL	corner	C0_73 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		228.8u
+	IQ_noload_A		97.21u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_73 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-569.6u
+	I_supply_A		2.097m
+	D11_LOAD_REGULATION	corner	C0_73 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_73 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_73 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_73 - 
+	D07_Vout_while_EN_low_mV		58.84
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.454
+	D07_Undershoot_at_2mA_mV		41.13
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_73 - 
+	D08_Undershoot_mV		41.06
+	D08_Overshoot_mV		45.19
+	D09_LOAD_IMPULSE	corner	C0_73 - 
+	D09_Undershoot_mV		83.15
+	D09_Undershoot_pct		3.464
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_74 - 
+	D01_UGB_Hz		2.661M
+	D01_PhaseMargin_deg		81.23
+	D01_GainMargin_dB		46.1
+	D01_DC_LoopGain_dB		77.66
+	D10_PSRR_DC_dB		74.29
+	D10_PSRR_min_dB		7.264
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_74 - 
+	D01_UGB_Hz		11.54M
+	D01_PhaseMargin_deg		90.47
+	D01_GainMargin_dB		34.49
+	D01_DC_LoopGain_dB		71.67
+	D10_PSRR_DC_dB		66.65
+	D10_PSRR_min_dB		6.029
+	D03_D05_VOUT_OFFSET_NL	corner	C0_74 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		450u
+	IQ_noload_A		148.2u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_74 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-732.6u
+	I_supply_A		2.148m
+	D11_LOAD_REGULATION	corner	C0_74 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_74 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_74 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_74 - 
+	D07_Vout_while_EN_low_mV		77.44
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.464
+	D07_Undershoot_at_2mA_mV		33.6
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_74 - 
+	D08_Undershoot_mV		33.59
+	D08_Overshoot_mV		37.54
+	D09_LOAD_IMPULSE	corner	C0_74 - 
+	D09_Undershoot_mV		83.26
+	D09_Undershoot_pct		3.469
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_75 - 
+	D01_UGB_Hz		1.423M
+	D01_PhaseMargin_deg		74.98
+	D01_GainMargin_dB		87.82
+	D01_DC_LoopGain_dB		82.82
+	D10_PSRR_DC_dB		71.14
+	D10_PSRR_min_dB		5.266
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_75 - 
+	D01_UGB_Hz		5.589M
+	D01_PhaseMargin_deg		129.7
+	D01_GainMargin_dB		88.16
+	D01_DC_LoopGain_dB		84.28
+	D10_PSRR_DC_dB		87.48
+	D10_PSRR_min_dB		3.369
+	D03_D05_VOUT_OFFSET_NL	corner	C0_75 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		140.8u
+	IQ_noload_A		68.63u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_75 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-452.3u
+	I_supply_A		2.069m
+	D11_LOAD_REGULATION	corner	C0_75 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_75 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_75 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_75 - 
+	D07_Vout_while_EN_low_mV		47.82
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.438
+	D07_Undershoot_at_2mA_mV		47.9
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_75 - 
+	D08_Undershoot_mV		47.64
+	D08_Overshoot_mV		52.38
+	D09_LOAD_IMPULSE	corner	C0_75 - 
+	D09_Undershoot_mV		83.05
+	D09_Undershoot_pct		3.461
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_76 - 
+	D01_UGB_Hz		1.945M
+	D01_PhaseMargin_deg		78.11
+	D01_GainMargin_dB		86.42
+	D01_DC_LoopGain_dB		80.98
+	D10_PSRR_DC_dB		69.79
+	D10_PSRR_min_dB		6.292
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_76 - 
+	D01_UGB_Hz		10.63M
+	D01_PhaseMargin_deg		99.63
+	D01_GainMargin_dB		86.58
+	D01_DC_LoopGain_dB		81.27
+	D10_PSRR_DC_dB		86.91
+	D10_PSRR_min_dB		4.588
+	D03_D05_VOUT_OFFSET_NL	corner	C0_76 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		249.1u
+	IQ_noload_A		97.21u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_76 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-556u
+	I_supply_A		2.097m
+	D11_LOAD_REGULATION	corner	C0_76 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_76 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_76 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_76 - 
+	D07_Vout_while_EN_low_mV		58.91
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.46
+	D07_Undershoot_at_2mA_mV		40.83
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_76 - 
+	D08_Undershoot_mV		40.76
+	D08_Overshoot_mV		44.77
+	D09_LOAD_IMPULSE	corner	C0_76 - 
+	D09_Undershoot_mV		83.18
+	D09_Undershoot_pct		3.466
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_77 - 
+	D01_UGB_Hz		2.679M
+	D01_PhaseMargin_deg		81.48
+	D01_GainMargin_dB		48.26
+	D01_DC_LoopGain_dB		77.94
+	D10_PSRR_DC_dB		66.92
+	D10_PSRR_min_dB		7.294
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_77 - 
+	D01_UGB_Hz		12.09M
+	D01_PhaseMargin_deg		88.3
+	D01_GainMargin_dB		33.37
+	D01_DC_LoopGain_dB		77.34
+	D10_PSRR_DC_dB		80.08
+	D10_PSRR_min_dB		6.059
+	D03_D05_VOUT_OFFSET_NL	corner	C0_77 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		481.7u
+	IQ_noload_A		148.2u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_77 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-703.2u
+	I_supply_A		2.148m
+	D11_LOAD_REGULATION	corner	C0_77 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_77 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_77 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_77 - 
+	D07_Vout_while_EN_low_mV		77.9
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.479
+	D07_Undershoot_at_2mA_mV		33.26
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_77 - 
+	D08_Undershoot_mV		33.26
+	D08_Overshoot_mV		37.14
+	D09_LOAD_IMPULSE	corner	C0_77 - 
+	D09_Undershoot_mV		83.3
+	D09_Undershoot_pct		3.471
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_78 - 
+	D01_UGB_Hz		1.427M
+	D01_PhaseMargin_deg		75.12
+	D01_GainMargin_dB		88.57
+	D01_DC_LoopGain_dB		81.2
+	D10_PSRR_DC_dB		66.17
+	D10_PSRR_min_dB		5.288
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_78 - 
+	D01_UGB_Hz		5.94M
+	D01_PhaseMargin_deg		128.7
+	D01_GainMargin_dB		88.8
+	D01_DC_LoopGain_dB		85.36
+	D10_PSRR_DC_dB		66.79
+	D10_PSRR_min_dB		3.357
+	D03_D05_VOUT_OFFSET_NL	corner	C0_78 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		180.3u
+	IQ_noload_A		68.63u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_78 - 
+	D03_Vout_V		2.399
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-505.5u
+	I_supply_A		2.069m
+	D11_LOAD_REGULATION	corner	C0_78 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_78 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_78 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_78 - 
+	D07_Vout_while_EN_low_mV		47.7
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.439
+	D07_Undershoot_at_2mA_mV		47.81
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_78 - 
+	D08_Undershoot_mV		47.64
+	D08_Overshoot_mV		52.51
+	D09_LOAD_IMPULSE	corner	C0_78 - 
+	D09_Undershoot_mV		83.12
+	D09_Undershoot_pct		3.463
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_79 - 
+	D01_UGB_Hz		1.951M
+	D01_PhaseMargin_deg		78.3
+	D01_GainMargin_dB		87.02
+	D01_DC_LoopGain_dB		79.45
+	D10_PSRR_DC_dB		63.36
+	D10_PSRR_min_dB		6.315
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_79 - 
+	D01_UGB_Hz		10.88M
+	D01_PhaseMargin_deg		99.05
+	D01_GainMargin_dB		87.19
+	D01_DC_LoopGain_dB		82.66
+	D10_PSRR_DC_dB		65.68
+	D10_PSRR_min_dB		4.592
+	D03_D05_VOUT_OFFSET_NL	corner	C0_79 - 
+	D03_Vout_V		2.4
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		311.8u
+	IQ_noload_A		97.22u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_79 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-609u
+	I_supply_A		2.097m
+	D11_LOAD_REGULATION	corner	C0_79 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_79 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_79 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_79 - 
+	D07_Vout_while_EN_low_mV		58.76
+	D07_Vout_settled_V		2.4
+	D07_Startup_peak_V		2.461
+	D07_Undershoot_at_2mA_mV		40.58
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_79 - 
+	D08_Undershoot_mV		40.61
+	D08_Overshoot_mV		44.5
+	D09_LOAD_IMPULSE	corner	C0_79 - 
+	D09_Undershoot_mV		83.24
+	D09_Undershoot_pct		3.468
+	D01_D02_D10_LOOP_PSRR_NL	corner	C0_80 - 
+	D01_UGB_Hz		2.687M
+	D01_PhaseMargin_deg		81.7
+	D01_GainMargin_dB		50.48
+	D01_DC_LoopGain_dB		76.57
+	D10_PSRR_DC_dB		59.36
+	D10_PSRR_min_dB		7.318
+	D01_D02_D10_LOOP_PSRR_FL	corner	C0_80 - 
+	D01_UGB_Hz		12.36M
+	D01_PhaseMargin_deg		87.79
+	D01_GainMargin_dB		33.91
+	D01_DC_LoopGain_dB		79.04
+	D10_PSRR_DC_dB		65.25
+	D10_PSRR_min_dB		6.072
+	D03_D05_VOUT_OFFSET_NL	corner	C0_80 - 
+	D03_Vout_V		2.401
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		587.1u
+	IQ_noload_A		148.2u
+	D03_D05_VOUT_OFFSET_FL	corner	C0_80 - 
+	D03_Vout_V		2.398
+	D03_Vref_V		1.221
+	D05_OTA_offset_V		-730u
+	I_supply_A		2.148m
+	D11_LOAD_REGULATION	corner	C0_80 - 
+	D11_LoadReg_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_NL	corner	C0_80 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D13_VOUT_VREF_vs_TEMP_FL	corner	C0_80 - 
+	D13_dVout_mV		Error	No
+	D13_dVref_mV		Error	No
+	D07_POWER_SEQUENCING	corner	C0_80 - 
+	D07_Vout_while_EN_low_mV		77.88
+	D07_Vout_settled_V		2.401
+	D07_Startup_peak_V		2.491
+	D07_Undershoot_at_2mA_mV		33.11
+	D08_D12_LOAD_PULSE_SETTLING	corner	C0_80 - 
+	D08_Undershoot_mV		33.11
+	D08_Overshoot_mV		37.13
+	D09_LOAD_IMPULSE	corner	C0_80 - 
+	D09_Undershoot_mV		83.35
+	D09_Undershoot_pct		3.473
+Design parameters: 
+	Cc		3p
+	vdd		2.97
+
+Interactive.0
+Number of points completed: 1
+Number of simulation errors: 2
+Interactive.0 completed. 
+Current time: Fri Dec  4 12:47:59 2026 

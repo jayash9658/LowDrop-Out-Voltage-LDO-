@@ -1,0 +1,52 @@
+Starting Monte Carlo Sampling...
+
+Current time: Fri Dec  4 12:52:57 2026 
+
+Variation: All
+
+MonteCarlo.0
+Number of points completed: 200
+Number of simulation errors: 0
+MonteCarlo.0 completed. 
+Current time: Fri Dec  4 12:53:25 2026 
+Monte Carlo Sampling yield summary:
+Number of spec values are in this yield data: 8
+MC_D04_D06_VOUT_OFFSET_FL	Nominal - 
+	D04_Vout_MC_V:	Yield	100%
+		Min 2.38342	Max 2.41323	Mean 2.39919	Number of errors 0
+MC_D04_D06_VOUT_OFFSET_FL	Nominal - 
+	D06_OTA_offset_MC_V:	Yield	100%
+		Min -0.00288518	Max 0.00347413	Mean -0.000564	Number of errors 0
+MC_D04_D06_VOUT_OFFSET_NL	Nominal - 
+	D04_Vout_MC_V:	Yield	100%
+		Min 2.38503	Max 2.41482	Mean 2.40079	Number of errors 0
+MC_D04_D06_VOUT_OFFSET_NL	Nominal - 
+	D06_OTA_offset_MC_V:	Yield	100%
+		Min -0.00208534	Max 0.00428793	Mean 0.000252372	Number of errors 0
+MC_D14_VOUT_vs_TEMP_FL	Nominal - 
+	D14_Vout_max_V:	Yield	100%
+		Min 2.38393	Max 2.41396	Mean 2.40055	Number of errors 0
+MC_D14_VOUT_vs_TEMP_FL	Nominal - 
+	D14_Vout_min_V:	Yield	100%
+		Min 2.38278	Max 2.41308	Mean 2.39808	Number of errors 0
+MC_D14_VOUT_vs_TEMP_NL	Nominal - 
+	D14_Vout_max_V:	Yield	100%
+		Min 2.38557	Max 2.41631	Mean 2.40228	Number of errors 0
+MC_D14_VOUT_vs_TEMP_NL	Nominal - 
+	D14_Vout_min_V:	Yield	100%
+		Min 2.38492	Max 2.41476	Mean 2.39988	Number of errors 0
+
+MC_D04_D06_VOUT_OFFSET_FL
+	Overall Yield	100%	Number of points passed	200	Total number of points	200
+
+MC_D04_D06_VOUT_OFFSET_NL
+	Overall Yield	100%	Number of points passed	200	Total number of points	200
+
+MC_D14_VOUT_vs_TEMP_FL
+	Overall Yield	100%	Number of points passed	200	Total number of points	200
+
+MC_D14_VOUT_vs_TEMP_NL
+	Overall Yield	100%	Number of points passed	200	Total number of points	200
+
+Estimated yield = 100% (200/200), 0 errors
+Estimated yield (No opregions) = 100% (200/200)
